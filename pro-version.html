@@ -1,0 +1,2683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>
+    ScrollStrike Pro – Increase Your Affiliate Link Clicks &amp; Revenue
+  </title>
+
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "z3lxk7gkv8");
+  </script>
+
+  <!-- Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/media/favicons/fegopics-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/media/favicons/favicon-96x96.png">
+
+  <!-- Apple Touch Icon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/media/favicons/fegopics-180x180.png">
+
+  <!-- Web Manifest (Android & PWA) -->
+  <link rel="manifest" href="/media/favicons/site.webmanifest">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    /* ==========================================================================
+         1. CSS VARIABLES & RESETS
+         ========================================================================== */
+    :root {
+      --primary: #ea580c;
+      --primary-hover: #c2410c;
+      --link-blue: #2563eb;
+      --link-blue-hover: #1d4ed8;
+      --bg-body: #f8fafc;
+      --bg-section: #ffffff;
+      --bg-alt: #f1f5f9;
+      --text-dark: #0f172a;
+      --text-black: #000000;
+      --text-body: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --border-subtle: #cbd5e1;
+      --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-main);
+      background-color: var(--bg-body);
+      color: var(--text-dark);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ==========================================================================
+         2. TYPOGRAPHY & BUTTONS
+         ========================================================================== */
+    .text-center {
+      text-align: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      border-radius: 9999px;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background-color: #ffffff;
+      color: var(--text-dark);
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    /* ==========================================================================
+         3. STICKY NAVBAR & CLEAN SIDE-BY-SIDE VERSION LINKS
+         ========================================================================== */
+    .navbar {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+
+    .navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-img {
+      height: 30px;
+      width: auto;
+      display: block;
+    }
+
+    /* Right-side blue link inside sticky navbar (appears when switcher links scroll away) */
+    .nav-scroll-alt-link {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--link-blue);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-4px);
+      transition: opacity 0.25s ease, transform 0.25s ease, color 0.2s ease;
+    }
+
+    .nav-scroll-alt-link.is-visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .nav-scroll-alt-link:hover {
+      color: var(--link-blue-hover);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Clean side-by-side blue links directly below navbar (centered horizontally) */
+    .version-switcher-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 28px;
+      padding-top: 18px;
+      padding-bottom: 4px;
+    }
+
+    .version-link {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--link-blue);
+      transition: color 0.2s ease;
+    }
+
+    .version-link:hover {
+      color: var(--link-blue-hover);
+    }
+
+    .version-link.is-current {
+      text-decoration: underline;
+      text-decoration-thickness: 2.5px;
+      text-underline-offset: 5px;
+    }
+
+    /* ==========================================================================
+         4. CLEAN HERO HEADER
+         ========================================================================== */
+    .hero-section {
+      padding: 44px 0 68px 0;
+    }
+
+    .hero-header {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .hero-brand-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .hero-square-logo {
+      width: 76px;
+      height: 76px;
+      object-fit: cover;
+      border-radius: 16px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .wp-plugin-label {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      line-height: 1.15;
+    }
+
+    .wp-label-title {
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--text-black);
+      letter-spacing: -0.5px;
+    }
+
+    .wp-label-sub {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--primary);
+      margin-top: 2px;
+    }
+
+    .hero-title {
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: -0.6px;
+      color: var(--text-black);
+      margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+      font-size: 19px;
+      color: var(--text-body);
+      margin-bottom: 30px;
+      line-height: 1.55;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .hero-actions .btn {
+      padding: 15px 32px;
+      font-size: 16px;
+    }
+
+    /* ==========================================================================
+         5. LEFT TEXT + RIGHT DEVICE SHOWCASE ROWS
+         ========================================================================== */
+    .showcase-row {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 56px;
+      width: 100%;
+    }
+
+    .showcase-text-col {
+      flex: 1;
+      max-width: 440px;
+      text-align: left;
+    }
+
+    .showcase-device-col {
+      flex: 1;
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .showcase-eyebrow {
+      color: var(--text-black);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 12.5px;
+      display: inline-block;
+      margin-bottom: 12px;
+      border-bottom: 3px solid var(--primary);
+      padding-bottom: 3px;
+    }
+
+    .showcase-heading {
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.22;
+      letter-spacing: -0.5px;
+      color: var(--text-black);
+      margin-bottom: 14px;
+    }
+
+    .showcase-desc {
+      font-size: 18px;
+      color: var(--text-body);
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    .showcase-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .showcase-meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--text-dark);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .showcase-meta-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--primary);
+      display: inline-block;
+    }
+
+    .replay-demo-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      color: var(--primary);
+      font-size: 13.5px;
+      font-weight: 800;
+      padding: 7px 15px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .replay-demo-btn:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* ==========================================================================
+         6. AUTHENTIC IPAD MOCKUP (TABLET & DESKTOP >= 768px)
+         ========================================================================== */
+    .device-frame-wrapper {
+      background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
+      border-radius: 30px;
+      padding: 16px;
+      box-shadow:
+        0 28px 55px -12px rgba(15, 23, 42, 0.32),
+        0 0 0 2px #475569,
+        inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+      position: relative;
+      width: 100%;
+    }
+
+    .device-frame-top-bar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-bottom: 10px;
+      position: relative;
+    }
+
+    .device-camera-notch {
+      width: 8px;
+      height: 8px;
+      background: radial-gradient(circle at 35% 35%, #3b82f6 0%, #0f172a 65%);
+      border-radius: 50%;
+      border: 1.5px solid #334155;
+    }
+
+    .iphone-dynamic-island,
+    .iphone-side-btn,
+    .iphone-home-indicator {
+      display: none;
+    }
+
+    .demo-card-container {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      width: 100%;
+      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+    }
+
+    .browser-content-viewport {
+      overflow: hidden;
+      position: relative;
+      background: #ffffff;
+      height: 700px;
+    }
+
+    .demo-scroll-body {
+      padding: 30px;
+      padding-bottom: 350px;
+      transition: transform 1.4s cubic-bezier(0.4, 0, 0.2, 1);
+      color: #222222;
+      font-weight: 300;
+      font-size: 14.5px;
+      line-height: 1.65;
+      letter-spacing: -0.01em;
+      position: relative;
+    }
+
+    .demo-blog-title {
+      font-size: 28px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: #111111;
+      letter-spacing: -0.025em;
+      margin-bottom: 22px;
+    }
+
+    .demo-intro {
+      font-size: 14px;
+      color: #383838;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+
+    .demo-section-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #111111;
+      letter-spacing: -0.02em;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #eeeeee;
+    }
+
+    .demo-list {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    .demo-list li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+      color: #3b3b3b;
+      line-height: 1.62;
+    }
+
+    .demo-list li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 8px;
+      width: 5px;
+      height: 5px;
+      background-color: #2b70e4;
+      border-radius: 50%;
+    }
+
+    .demo-list li strong {
+      font-weight: 700;
+      color: #111111;
+    }
+
+    .demo-checklist-card {
+      background-color: #f8fafc;
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-top: 26px;
+      margin-bottom: 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .demo-checklist-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 4px;
+      background-color: #2563eb;
+    }
+
+    .demo-checklist-card h4 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #111111;
+      margin-bottom: 14px;
+    }
+
+    /* Status HUD inside Device Screen */
+    .demo-hud-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 45;
+      background: rgba(15, 23, 42, 0.88);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .demo-hud-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #f97316;
+    }
+
+    /* ==========================================================================
+         7. EXACT SCROLLSTRIKE PRO TOOLTIP & FOCUS MODE DIM OVERLAY
+         ========================================================================== */
+    .scrollstrike-trigger-word {
+      position: relative !important;
+      background-color: transparent;
+      text-decoration: none;
+      display: inline !important;
+      z-index: 10;
+    }
+
+    .demo-affiliate-link {
+      color: #2563eb;
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
+    /* Exact Pro Tooltip Box matching original shared pro-version.html */
+    .scrollstrike-tooltip-box {
+      position: absolute;
+      bottom: calc(100% + 15px);
+      left: 50%;
+      transform: translateX(-50%) translateY(10px);
+      width: 255px;
+      max-width: 255px;
+      box-sizing: border-box !important;
+      white-space: normal !important;
+      word-break: break-word !important;
+      overflow-wrap: break-word !important;
+      text-align: left !important;
+      background-color: #be123c;
+      color: #ffffff;
+      padding: 14px 38px 12px 14px !important;
+      border-radius: 8px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+      font-family: inherit;
+      font-size: 14px;
+      line-height: 1.4;
+      z-index: 35;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .scrollstrike-tooltip-box.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .scrollstrike-close-btn {
+      position: absolute;
+      top: 6px;
+      right: 8px;
+      font-size: 13px !important;
+      font-weight: bold;
+      cursor: pointer;
+      line-height: 1 !important;
+      background: transparent !important;
+      padding: 4px !important;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .scrollstrike-content {
+      text-align: left !important;
+    }
+
+    .scrollstrike-content p {
+      font-size: 13.5px;
+      font-weight: 500;
+      text-align: left !important;
+      margin: 0 0 6px 0 !important;
+      padding: 0 !important;
+      line-height: 1.4 !important;
+      color: #ffffff;
+    }
+
+    .vini-img-wrapper {
+      width: 100% !important;
+      box-sizing: border-box;
+      text-align: left;
+      margin-top: 8px;
+      margin-bottom: 2px;
+    }
+
+    .vini-img-wrapper img {
+      max-width: 100% !important;
+      height: auto !important;
+      display: inline-block !important;
+      vertical-align: middle;
+      border-radius: 6px;
+    }
+
+    .scrollstrike-arrow {
+      position: absolute;
+      bottom: -14px !important;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: 16px 16px 0 16px !important;
+      border-color: #be123c transparent transparent transparent;
+      z-index: 10;
+      pointer-events: none;
+    }
+
+    /* Exact Focus Mode Dim Overlay with XOR Spotlight Cutout Hole (from style.css & image_a665e0.png) */
+    .ss-demo-focus-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(90, 95, 102, 0.44);
+      z-index: 20;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s ease;
+      -webkit-mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000);
+      -webkit-mask-size: 100% 100%, var(--hole-w, 0px) var(--hole-h, 0px);
+      -webkit-mask-position: 0 0, var(--hole-x, -9999px) var(--hole-y, -9999px);
+      -webkit-mask-repeat: no-repeat;
+      -webkit-mask-composite: xor;
+      mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000);
+      mask-size: 100% 100%, var(--hole-w, 0px) var(--hole-h, 0px);
+      mask-position: 0 0, var(--hole-x, -9999px) var(--hole-y, -9999px);
+      mask-repeat: no-repeat;
+      mask-composite: exclude;
+    }
+
+    .ss-demo-focus-overlay.is-active {
+      opacity: 1;
+    }
+
+    .scrollstrike-trigger-word.ss-focus-elevated {
+      z-index: 30 !important;
+      position: relative !important;
+    }
+
+    .scrollstrike-trigger-word.ss-focus-elevated .scrollstrike-tooltip-box {
+      z-index: 35 !important;
+    }
+
+    /* ==========================================================================
+         8. SECTIONS, SHOWCASE STACK, PROBLEM/SOLUTION & EXISTING SECTIONS
+         ========================================================================== */
+    .section-padding {
+      padding: 88px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .bg-gray-section {
+      background-color: var(--bg-alt);
+    }
+
+    .section-title {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--text-dark);
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      font-size: 18px;
+      color: var(--text-body);
+      max-width: 600px;
+      margin: 0 auto 68px auto;
+      line-height: 1.55;
+    }
+
+    .features-showcase-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 112px;
+    }
+
+    /* Problem & Solution Cards */
+    .problem-solution-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      max-width: 860px;
+      margin: 40px auto 0 auto;
+    }
+
+    .ps-card {
+      border-radius: 20px;
+      padding: 36px 32px;
+      position: relative;
+      box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .ps-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 35px -5px rgba(0, 0, 0, 0.07);
+    }
+
+    .ps-card-problem {
+      background: #ffffff;
+      border: 1px solid #fed7aa;
+    }
+
+    .ps-card-solution {
+      background: #ffffff;
+      border: 1px solid #bfdbfe;
+    }
+
+    .ps-label {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .ps-label-problem {
+      color: #ea580c;
+    }
+
+    .ps-label-solution {
+      color: #2563eb;
+    }
+
+    .ps-statement {
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.45;
+      letter-spacing: -0.4px;
+      color: #1e293b;
+      max-width: 740px;
+    }
+
+    .ps-highlight-red {
+      color: #ea580c;
+      font-weight: 800;
+    }
+
+    .ps-highlight-blue {
+      color: #2563eb;
+      font-weight: 800;
+    }
+
+    /* Expandable Features & How to Use Sections (Preserved from Original) */
+    .expandable-card {
+      background: transparent;
+      border: none;
+      padding: 0;
+      position: relative;
+      box-shadow: none;
+      max-width: 1060px;
+      margin: 44px auto 0 auto;
+    }
+
+    .expandable-content {
+      max-height: 820px;
+      overflow: hidden;
+      position: relative;
+      transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .expandable-content::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 160px;
+      background: linear-gradient(to bottom, rgba(248, 250, 252, 0) 0%, rgba(248, 250, 252, 0.85) 60%, rgba(248, 250, 252, 1) 100%);
+      pointer-events: none;
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+
+    .bg-gray-section .expandable-content::after {
+      background: linear-gradient(to bottom, rgba(241, 245, 249, 0) 0%, rgba(241, 245, 249, 0.85) 60%, rgba(241, 245, 249, 1) 100%);
+    }
+
+    .expandable-content.is-open {
+      max-height: 12000px !important;
+    }
+
+    .expandable-content.is-open::after {
+      opacity: 0;
+    }
+
+    .expand-btn-wrap {
+      text-align: center;
+      margin-top: 48px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      color: var(--link-blue);
+      font-size: 16px;
+      font-weight: 800;
+      padding: 8px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      transition: all 0.2s ease;
+    }
+
+    .toggle-btn:hover {
+      color: var(--link-blue-hover);
+      background: rgba(37, 99, 235, 0.08);
+      transform: translateY(-1px);
+    }
+
+    .toggle-btn .arrow-icon {
+      stroke: var(--link-blue);
+      transition: transform 0.3s ease, stroke 0.2s ease;
+    }
+
+    .toggle-btn.is-open .arrow-icon {
+      transform: rotate(180deg);
+    }
+
+    .black-label {
+      color: var(--text-black);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 13px;
+      display: inline-block;
+      margin-bottom: 14px;
+      border-bottom: 3px solid var(--text-black);
+      padding-bottom: 2px;
+    }
+
+    .vertical-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 130px;
+    }
+
+    .step-card-centered,
+    .feature-card-centered {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 60px;
+      text-align: left;
+      width: 100%;
+    }
+
+    .step-info-centered,
+    .feature-info-centered {
+      flex: 1;
+      max-width: 480px;
+      margin: 0;
+      text-align: left;
+    }
+
+    .step-number-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      background: #ffedd5;
+      color: var(--primary);
+      font-size: 18px;
+      font-weight: 800;
+      border-radius: 50%;
+      margin-bottom: 18px;
+    }
+
+    .step-title,
+    .feature-heading {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 14px;
+      letter-spacing: -0.4px;
+      line-height: 1.3;
+    }
+
+    .step-desc,
+    .feature-desc {
+      font-size: 18px;
+      color: var(--text-body);
+      line-height: 1.7;
+    }
+
+    .step-screenshot-wrap {
+      flex: 1.15;
+      max-width: 540px;
+      width: 100%;
+      margin: 0;
+    }
+
+    .step-screenshot-img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 12px 30px -4px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .step-screenshot-img:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px -4px rgba(15, 23, 42, 0.12), 0 6px 14px -2px rgba(15, 23, 42, 0.06);
+    }
+
+    /* CTA Banner & FAQs */
+    .cta-banner-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 56px 32px;
+      max-width: 680px;
+      margin: 0 auto;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+
+    .cta-banner-title {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--text-dark);
+      letter-spacing: -0.5px;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .cta-banner-sub {
+      font-size: 17px;
+      color: var(--text-body);
+      margin-bottom: 32px;
+      line-height: 1.5;
+    }
+
+    .cta-btn-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-summary-download {
+      padding: 16px 40px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .summary-micro-copy {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .lite-bridge-strip {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 15px;
+      color: var(--text-body);
+    }
+
+    .lite-bridge-strip a {
+      color: var(--link-blue);
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .faq-wrapper {
+      max-width: 860px;
+      margin: 40px auto 0 auto;
+    }
+
+    .faq-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 38px 44px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-card details {
+      padding: 26px 0;
+    }
+
+    .faq-card details:first-child {
+      padding-top: 4px;
+    }
+
+    .faq-card details:last-child {
+      padding-bottom: 4px;
+    }
+
+    .faq-card details+details {
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-card summary {
+      font-family: var(--font-main);
+      font-weight: 700;
+      font-size: 18.5px;
+      line-height: 1.45;
+      color: var(--text-dark);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      user-select: none;
+      transition: color 0.2s ease;
+    }
+
+    .faq-card summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-card summary:hover {
+      color: var(--primary);
+    }
+
+    .faq-card summary::after {
+      content: '+';
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--text-muted);
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .faq-card details[open] summary::after {
+      content: '−';
+      color: var(--primary);
+    }
+
+    .faq-answer {
+      font-size: 16.5px;
+      color: var(--text-body);
+      margin-top: 16px;
+      line-height: 1.75;
+      padding-right: 20px;
+    }
+
+    .faq-answer p {
+      margin-bottom: 12px;
+    }
+
+    .faq-answer p:last-child {
+      margin-bottom: 0;
+    }
+
+    .sticky-bottom-btn {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 999;
+      padding: 14px 24px;
+      font-size: 15px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(20px);
+      transition: opacity 0.3s ease, transform 0.3s ease, background-color 0.2s ease;
+    }
+
+    .sticky-bottom-btn.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      background: var(--text-dark);
+      color: #94a3b8;
+      font-size: 13px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .footer-links a {
+      color: #cbd5e1;
+      transition: color 0.2s ease;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* ==========================================================================
+         9. RESPONSIVE MEDIA QUERIES (IPAD ON TABLET/DESKTOP, IPHONE ON MOBILE)
+         ========================================================================== */
+    @media (min-width: 768px) and (max-width: 1100px) {
+      .showcase-row,
+      .step-card-centered,
+      .feature-card-centered {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 36px;
+      }
+
+      .showcase-text-col,
+      .step-info-centered,
+      .feature-info-centered {
+        width: 100%;
+        max-width: 680px;
+        text-align: center;
+        margin: 0 auto;
+      }
+
+      .showcase-pill-row {
+        justify-content: center;
+      }
+
+      .showcase-device-col,
+      .step-screenshot-wrap {
+        width: 90%;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .demo-scroll-body {
+        padding: 24px;
+        padding-bottom: 300px;
+      }
+
+      .vertical-stack {
+        gap: 110px;
+      }
+    }
+
+    /* PHONE VIEW (max-width: 767px) -> EXACT SHARED PRO PHONE DIMENSIONS + IPHONE CHASSIS */
+    @media (max-width: 767px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .version-link,
+      .nav-scroll-alt-link {
+        font-size: 16px;
+      }
+
+      .hero-section {
+        padding: 36px 0 54px 0;
+      }
+
+      .hero-title {
+        font-size: 32px;
+        line-height: 1.2;
+      }
+
+      .hero-subtitle {
+        font-size: 18px;
+        line-height: 1.55;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+        max-width: 340px;
+        font-size: 17px;
+        padding: 16px 28px;
+      }
+
+      .showcase-row,
+      .step-card-centered,
+      .feature-card-centered {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 28px;
+      }
+
+      .showcase-text-col,
+      .step-info-centered,
+      .feature-info-centered {
+        text-align: center;
+        padding: 0 2px;
+        margin: 0 auto;
+      }
+
+      .showcase-heading {
+        font-size: 26px;
+        line-height: 1.25;
+      }
+
+      .showcase-desc {
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      .showcase-pill-row {
+        justify-content: center;
+      }
+
+      .showcase-meta-pill,
+      .replay-demo-btn {
+        font-size: 14.5px;
+        padding: 8px 16px;
+      }
+
+      .showcase-device-col {
+        width: 100% !important;
+        max-width: 350px !important;
+        margin: 0 auto !important;
+        position: relative;
+      }
+
+      .device-frame-wrapper {
+        background: #0f172a !important;
+        border-radius: 40px !important;
+        padding: 8px 8px 10px 8px !important;
+        box-shadow:
+          0 20px 45px -10px rgba(0, 0, 0, 0.45),
+          0 0 0 2px #334155 !important;
+        position: relative;
+      }
+
+      .iphone-side-btn {
+        display: block;
+        position: absolute;
+        background: #3f3f46;
+        border-radius: 2px;
+      }
+
+      .iphone-btn-silent {
+        left: -4px;
+        top: 84px;
+        width: 3px;
+        height: 20px;
+      }
+
+      .iphone-btn-vol-up {
+        left: -4px;
+        top: 120px;
+        width: 3px;
+        height: 38px;
+      }
+
+      .iphone-btn-vol-down {
+        left: -4px;
+        top: 168px;
+        width: 3px;
+        height: 38px;
+      }
+
+      .iphone-btn-power {
+        right: -4px;
+        top: 134px;
+        width: 3px;
+        height: 54px;
+      }
+
+      .device-frame-top-bar {
+        display: none !important;
+      }
+
+      .iphone-dynamic-island {
+        display: flex !important;
+        align-items: center;
+        justify-content: flex-end;
+        padding-right: 8px;
+        width: 82px;
+        height: 20px;
+        background: #000000;
+        border-radius: 999px;
+        position: absolute;
+        top: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 40;
+        box-shadow: 0 1px 2px rgba(255, 255, 255, 0.08);
+      }
+
+      .iphone-dynamic-island::after {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: radial-gradient(circle at 35% 35%, #2563eb 0%, #090d16 70%);
+        border: 1px solid #1e293b;
+      }
+
+      .iphone-home-indicator {
+        display: block !important;
+        width: 96px;
+        height: 4px;
+        background: #0f172a;
+        opacity: 0.35;
+        border-radius: 999px;
+        position: absolute;
+        bottom: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 40;
+        pointer-events: none;
+      }
+
+      .demo-card-container {
+        border-radius: 34px !important;
+      }
+
+      .browser-content-viewport {
+        height: 640px !important;
+      }
+
+      .demo-scroll-body {
+        padding: 46px 14px 280px 14px !important;
+      }
+
+      .demo-blog-title {
+        font-size: 22px !important;
+        line-height: 1.28 !important;
+        margin-bottom: 16px !important;
+      }
+
+      .scrollstrike-tooltip-box {
+        width: 250px !important;
+        max-width: 250px !important;
+        padding: 12px 30px 10px 12px !important;
+        font-size: 13px !important;
+        text-align: left !important;
+      }
+
+      .scrollstrike-content p {
+        font-size: 14px !important;
+        line-height: 1.55 !important;
+        text-align: left !important;
+      }
+
+      .demo-hud-badge {
+        top: 44px;
+        right: 12px;
+        font-size: 11px;
+        padding: 4px 10px;
+      }
+
+      .section-padding {
+        padding: 64px 0;
+      }
+
+      .section-title {
+        font-size: 30px;
+      }
+
+      .section-subtitle {
+        font-size: 18px;
+        margin-bottom: 52px;
+      }
+
+      .features-showcase-stack,
+      .vertical-stack {
+        gap: 92px;
+      }
+
+      .ps-statement {
+        font-size: 21px;
+      }
+
+      .step-screenshot-wrap {
+        width: 100%;
+        max-width: 480px;
+        margin: 0 auto;
+      }
+
+      #faqs .container {
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      .faq-card {
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+        padding: 28px 20px;
+      }
+
+      .faq-card summary {
+        font-size: 19px;
+      }
+
+      .faq-answer {
+        font-size: 17.5px;
+      }
+
+      .sticky-bottom-btn {
+        bottom: 16px;
+        right: 16px;
+        left: 16px;
+        text-align: center;
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- TOP STICKY NAVBAR -->
+  <header class="navbar" id="siteNavbar">
+    <div class="container">
+      <a href="#">
+        <img src="media/fegopics-logo.png" alt="FegoPics" class="logo-img" />
+      </a>
+      <!-- Appears on right side of sticky nav once the links below scroll away -->
+      <a href="index.html" class="nav-scroll-alt-link" id="navScrollLiteLink">Lite Version</a>
+    </div>
+  </header>
+
+  <!-- CLEAN SIDE-BY-SIDE BLUE LINKS DIRECTLY BELOW NAVBAR -->
+  <div class="container">
+    <div class="version-switcher-row" id="versionSwitcherBar">
+      <a href="index.html" class="version-link">Lite Version</a>
+      <a href="pro-version.html" class="version-link is-current">Pro Version</a>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       CLEAN HERO HEADER
+       ====================================================================== -->
+  <section class="hero-section">
+    <div class="hero-header container">
+      <div class="hero-brand-wrap">
+        <img src="media/ScrollStrike-logo.jpg" alt="ScrollStrike Pro" class="hero-square-logo" />
+        <div class="wp-plugin-label">
+          <span class="wp-label-title">Pro</span>
+          <span class="wp-label-sub">WordPress Plugin</span>
+        </div>
+      </div>
+
+      <h1 class="hero-title">
+        Increase Your Affiliate Link Clicks &amp; Revenue
+      </h1>
+      <p class="hero-subtitle">
+        Automatically pop up floating highlighter notes, product previews, and Focus Mode spotlight dim over your links as visitors scroll.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="downloads/ScrollStrike.zip" id="mainHeroDownloadBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Free Download Plugin</span>
+        </a>
+        <a class="btn btn-outline" href="#what-pro-does">
+          <span>See Pro in Action</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       VERTICAL LIST OF PRO SECTIONS: LEFT TEXT + RIGHT LIVE IPAD/IPHONE UI
+       ====================================================================== -->
+  <section class="section-padding bg-gray-section" id="what-pro-does">
+    <div class="container">
+      <h2 class="section-title text-center">
+        What You Can Do with ScrollStrike Pro
+      </h2>
+      <p class="section-subtitle text-center">
+        Watch each Pro feature trigger live inside a blog post when your target link scrolls into view.
+      </p>
+
+      <div class="features-showcase-stack">
+
+        <!-- A. HIGHLIGHTER NOTE APPEAR OVER LINK ON SCROLL -->
+        <div class="showcase-row" data-demo="pro-note">
+          <div class="showcase-text-col">
+            <span class="showcase-eyebrow">01 • Floating Highlighter Note</span>
+            <h3 class="showcase-heading">Highlighter note appears over your link on scroll</h3>
+            <p class="showcase-desc">
+              When your target affiliate link comes into view while reading, a rich callout note with text and image pops up directly above it.
+            </p>
+            <div class="showcase-pill-row">
+              <span class="showcase-meta-pill"><span class="showcase-meta-dot"></span> Note + Image Card</span>
+              <button type="button" class="replay-demo-btn" onclick="replayProDemo('pro-note')">↻ Replay</button>
+            </div>
+          </div>
+
+          <div class="showcase-device-col">
+            <div class="device-frame-wrapper">
+              <span class="iphone-side-btn iphone-btn-silent"></span>
+              <span class="iphone-side-btn iphone-btn-vol-up"></span>
+              <span class="iphone-side-btn iphone-btn-vol-down"></span>
+              <span class="iphone-side-btn iphone-btn-power"></span>
+              <div class="iphone-dynamic-island"></div>
+              <div class="device-frame-top-bar">
+                <div class="device-camera-notch"></div>
+              </div>
+              <div class="demo-card-container">
+                <div class="browser-content-viewport" id="viewport-pro-note">
+                  <div class="demo-scroll-body" id="scroll-pro-note">
+                    <h4 class="demo-blog-title">Complete Living Room Decor Guide: Ideas, Items &amp; Placement Rules</h4>
+                    <p class="demo-intro">
+                      A well-decorated living room balances functional layouts, correct proportions, and layered accents. Below is a complete guide breaking down essential decor categories and specific items, along with exact rules on where and how to place them.
+                    </p>
+                    <h5 class="demo-section-title">1. Wall Art &amp; Mirrors</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Large Statement Canvas / Framed Prints:</strong> Hang directly above the main sofa or on the primary focal wall. Position the center of the frame at eye level (57 to 60 inches from the floor) and ensure its width spans about two-thirds of the sofa’s width to maintain visual balance.
+                      </li>
+                      <li>
+                        <strong>Gallery Wall Set:</strong> Arrange on an expansive empty wall opposite the seating area. Maintain a consistent 2 to 3-inch gap between individual frames to keep the arrangement unified and intentionally structured.
+                      </li>
+                      <li>
+                        <strong>Accent Mirrors:</strong> Mount opposite windows or adjacent to major light sources. Reflecting natural light throughout the room opens up tight visual angles and makes smaller living spaces feel larger.
+                      </li>
+                    </ul>
+                    <h5 class="demo-section-title">2. Lighting &amp; Fixtures</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Ceiling Pendant / Chandelier:</strong> Mount centrally over the main seating cluster or coffee table. Ensure the bottom of the fixture hangs at least 7 feet above the floor to provide ambient light without obstructing movement.
+                      </li>
+                      <li>
+                        <strong>Corner Floor Lighting:</strong> Place tall floor lamps directly near empty room corners. Positioning a floor lamp at a corner space anchors an otherwise unused area, draws the eye upward to emphasize ceiling height, and eliminates harsh visual dead zones to make the entire layout feel finished and balanced. You can explore top options on Amazon, Walmart, and other retailers to see which
+                        <mark class="scrollstrike-trigger-word" id="trigger-pro-note">
+                          <a class="demo-affiliate-link" href="#" onclick="return false;">floor lamps for corner space</a>
+                          <div class="scrollstrike-tooltip-box" id="tooltip-pro-note" style="background-color:#be123c;">
+                            <span class="scrollstrike-close-btn">✕</span>
+                            <div class="scrollstrike-content">
+                              <p>Discover 15 top-rated corner floor lamps for warm living room lighting.</p>
+                              <div class="vini-img-wrapper">
+                                <img src="media/asset/sample-image.png" alt="15 Best Corner Floor Lamps for Living Room" />
+                              </div>
+                            </div>
+                            <div class="scrollstrike-arrow" style="border-top-color:#be123c;"></div>
+                          </div>
+                        </mark>
+                        fit best in your living room.
+                      </li>
+                      <li>
+                        <strong>Table Lamps:</strong> Position on side tables flanking the sofa or on a console table. Set the height so the bottom edge of the lampshade aligns with eye level when seated to prevent direct glare.
+                      </li>
+                    </ul>
+                    <h5 class="demo-section-title">3. Surface &amp; Tabletop Decor</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Decorative Trays:</strong> Place on the center of coffee tables or ottomans. Grouping smaller accessories like remotes, coasters, and candles inside a tray prevents tabletop clutter while creating a neat focal point.
+                      </li>
+                      <li>
+                        <strong>Coffee Table Books &amp; Vases:</strong> Stack 2 to 3 large hardcovers on a coffee table, topped with a medium-sized ceramic vase. Varying the height of these items creates depth and visual texture on flat surfaces.
+                      </li>
+                    </ul>
+                    <div class="demo-checklist-card">
+                      <h4>Key Living Room Decor Checklist</h4>
+                      <ul class="demo-list" style="margin-bottom:0;">
+                        <li><strong>Proportional Area Rug:</strong> Anchors all main seating pieces together seamlessly.</li>
+                        <li><strong>Corner Lighting Solution:</strong> Uses floor lamps to fill empty room angles and balance out your lighting scheme.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="iphone-home-indicator"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- B. FOCUS MODE (BACKGROUND DIM WITH SPOTLIGHT CUTOUT HOLE) -->
+        <div class="showcase-row" data-demo="pro-focus">
+          <div class="showcase-text-col">
+            <span class="showcase-eyebrow">02 • Focus Mode (Background Dim)</span>
+            <h3 class="showcase-heading">Background dims around your link for maximum focus</h3>
+            <p class="showcase-desc">
+              When the reader reaches your link, the surrounding page softly dims while keeping your link and note crystal clear inside a spotlight cutout.
+            </p>
+            <div class="showcase-pill-row">
+              <span class="showcase-meta-pill"><span class="showcase-meta-dot"></span> Spotlight Cutout</span>
+              <button type="button" class="replay-demo-btn" onclick="replayProDemo('pro-focus')">↻ Replay</button>
+            </div>
+          </div>
+
+          <div class="showcase-device-col">
+            <div class="device-frame-wrapper">
+              <span class="iphone-side-btn iphone-btn-silent"></span>
+              <span class="iphone-side-btn iphone-btn-vol-up"></span>
+              <span class="iphone-side-btn iphone-btn-vol-down"></span>
+              <span class="iphone-side-btn iphone-btn-power"></span>
+              <div class="iphone-dynamic-island"></div>
+              <div class="device-frame-top-bar">
+                <div class="device-camera-notch"></div>
+              </div>
+              <div class="demo-card-container">
+                <div class="browser-content-viewport" id="viewport-pro-focus">
+                  <div class="demo-hud-badge" id="hud-pro-focus">
+                    <span class="demo-hud-dot"></span>
+                    <span id="hud-text-pro-focus">Scrolling…</span>
+                  </div>
+                  <div class="demo-scroll-body" id="scroll-pro-focus">
+                    <div class="ss-demo-focus-overlay" id="overlay-pro-focus"></div>
+                    <h4 class="demo-blog-title">Complete Living Room Decor Guide: Ideas, Items &amp; Placement Rules</h4>
+                    <p class="demo-intro">
+                      A well-decorated living room balances functional layouts, correct proportions, and layered accents. Below is a complete guide breaking down essential decor categories and specific items, along with exact rules on where and how to place them.
+                    </p>
+                    <h5 class="demo-section-title">1. Wall Art &amp; Mirrors</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Large Statement Canvas / Framed Prints:</strong> Hang directly above the main sofa or on the primary focal wall. Position the center of the frame at eye level (57 to 60 inches from the floor) and ensure its width spans about two-thirds of the sofa’s width to maintain visual balance.
+                      </li>
+                      <li>
+                        <strong>Gallery Wall Set:</strong> Arrange on an expansive empty wall opposite the seating area. Maintain a consistent 2 to 3-inch gap between individual frames to keep the arrangement unified and intentionally structured.
+                      </li>
+                      <li>
+                        <strong>Accent Mirrors:</strong> Mount opposite windows or adjacent to major light sources. Reflecting natural light throughout the room opens up tight visual angles and makes smaller living spaces feel larger.
+                      </li>
+                    </ul>
+                    <h5 class="demo-section-title">2. Lighting &amp; Fixtures</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Ceiling Pendant / Chandelier:</strong> Mount centrally over the main seating cluster or coffee table. Ensure the bottom of the fixture hangs at least 7 feet above the floor to provide ambient light without obstructing movement.
+                      </li>
+                      <li>
+                        <strong>Corner Floor Lighting:</strong> Place tall floor lamps directly near empty room corners. Positioning a floor lamp at a corner space anchors an otherwise unused area, draws the eye upward to emphasize ceiling height, and eliminates harsh visual dead zones to make the entire layout feel finished and balanced. You can explore top options on Amazon, Walmart, and other retailers to see which
+                        <mark class="scrollstrike-trigger-word" id="trigger-pro-focus">
+                          <a class="demo-affiliate-link" href="#" onclick="return false;">floor lamps for corner space</a>
+                          <div class="scrollstrike-tooltip-box" id="tooltip-pro-focus" style="background-color:#c21d46;">
+                            <span class="scrollstrike-close-btn">✕</span>
+                            <div class="scrollstrike-content">
+                              <p>Discover 15 top-rated corner floor lamps for warm living room lighting.</p>
+                              <div class="vini-img-wrapper">
+                                <img src="media/asset/sample-image.png" alt="15 Best Corner Floor Lamps for Living Room" />
+                              </div>
+                            </div>
+                            <div class="scrollstrike-arrow" style="border-top-color:#c21d46;"></div>
+                          </div>
+                        </mark>
+                        fit best in your living room.
+                      </li>
+                      <li>
+                        <strong>Table Lamps:</strong> Position on side tables flanking the sofa or on a console table. Set the height so the bottom edge of the lampshade aligns with eye level when seated to prevent direct glare.
+                      </li>
+                    </ul>
+                    <h5 class="demo-section-title">3. Surface &amp; Tabletop Decor</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Decorative Trays:</strong> Place on the center of coffee tables or ottomans. Grouping smaller accessories like remotes, coasters, and candles inside a tray prevents tabletop clutter while creating a neat focal point.
+                      </li>
+                      <li>
+                        <strong>Coffee Table Books &amp; Vases:</strong> Stack 2 to 3 large hardcovers on a coffee table, topped with a medium-sized ceramic vase. Varying the height of these items creates depth and visual texture on flat surfaces.
+                      </li>
+                    </ul>
+                    <div class="demo-checklist-card">
+                      <h4>Key Living Room Decor Checklist</h4>
+                      <ul class="demo-list" style="margin-bottom:0;">
+                        <li><strong>Proportional Area Rug:</strong> Anchors all main seating pieces together seamlessly.</li>
+                        <li><strong>Corner Lighting Solution:</strong> Uses floor lamps to fill empty room angles and balance out your lighting scheme.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="iphone-home-indicator"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- C. TRIGGER DELAY BEFORE HIGHLIGHTER NOTE APPEARS -->
+        <div class="showcase-row" data-demo="pro-delay">
+          <div class="showcase-text-col">
+            <span class="showcase-eyebrow">03 • Trigger Delay</span>
+            <h3 class="showcase-heading">Highlighter note appears after your chosen delay</h3>
+            <p class="showcase-desc">
+              Set an exact delay in seconds once the link enters view—if the visitor scrolls past early, the timer cancels automatically.
+            </p>
+            <div class="showcase-pill-row">
+              <span class="showcase-meta-pill"><span class="showcase-meta-dot"></span> 3.5 Seconds Delay</span>
+              <button type="button" class="replay-demo-btn" onclick="replayProDemo('pro-delay')">↻ Replay</button>
+            </div>
+          </div>
+
+          <div class="showcase-device-col">
+            <div class="device-frame-wrapper">
+              <span class="iphone-side-btn iphone-btn-silent"></span>
+              <span class="iphone-side-btn iphone-btn-vol-up"></span>
+              <span class="iphone-side-btn iphone-btn-vol-down"></span>
+              <span class="iphone-side-btn iphone-btn-power"></span>
+              <div class="iphone-dynamic-island"></div>
+              <div class="device-frame-top-bar">
+                <div class="device-camera-notch"></div>
+              </div>
+              <div class="demo-card-container">
+                <div class="browser-content-viewport" id="viewport-pro-delay">
+                  <div class="demo-hud-badge" id="hud-pro-delay">
+                    <span class="demo-hud-dot"></span>
+                    <span id="hud-text-pro-delay">Waiting…</span>
+                  </div>
+                  <div class="demo-scroll-body" id="scroll-pro-delay">
+                    <h4 class="demo-blog-title">Complete Living Room Decor Guide: Ideas, Items &amp; Placement Rules</h4>
+                    <p class="demo-intro">
+                      A well-decorated living room balances functional layouts, correct proportions, and layered accents. Below is a complete guide breaking down essential decor categories and specific items, along with exact rules on where and how to place them.
+                    </p>
+                    <h5 class="demo-section-title">1. Wall Art &amp; Mirrors</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Large Statement Canvas / Framed Prints:</strong> Hang directly above the main sofa or on the primary focal wall. Position the center of the frame at eye level (57 to 60 inches from the floor) and ensure its width spans about two-thirds of the sofa’s width to maintain visual balance.
+                      </li>
+                      <li>
+                        <strong>Gallery Wall Set:</strong> Arrange on an expansive empty wall opposite the seating area. Maintain a consistent 2 to 3-inch gap between individual frames to keep the arrangement unified and intentionally structured.
+                      </li>
+                      <li>
+                        <strong>Accent Mirrors:</strong> Mount opposite windows or adjacent to major light sources. Reflecting natural light throughout the room opens up tight visual angles and makes smaller living spaces feel larger.
+                      </li>
+                    </ul>
+                    <h5 class="demo-section-title">2. Lighting &amp; Fixtures</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Ceiling Pendant / Chandelier:</strong> Mount centrally over the main seating cluster or coffee table. Ensure the bottom of the fixture hangs at least 7 feet above the floor to provide ambient light without obstructing movement.
+                      </li>
+                      <li>
+                        <strong>Corner Floor Lighting:</strong> Place tall floor lamps directly near empty room corners. Positioning a floor lamp at a corner space anchors an otherwise unused area, draws the eye upward to emphasize ceiling height, and eliminates harsh visual dead zones to make the entire layout feel finished and balanced. You can explore top options on Amazon, Walmart, and other retailers to see which
+                        <mark class="scrollstrike-trigger-word" id="trigger-pro-delay">
+                          <a class="demo-affiliate-link" href="#" onclick="return false;">floor lamps for corner space</a>
+                          <div class="scrollstrike-tooltip-box" id="tooltip-pro-delay" style="background-color:#be123c;">
+                            <span class="scrollstrike-close-btn">✕</span>
+                            <div class="scrollstrike-content">
+                              <p>Discover 15 top-rated corner floor lamps for warm living room lighting.</p>
+                              <div class="vini-img-wrapper">
+                                <img src="media/asset/sample-image.png" alt="15 Best Corner Floor Lamps for Living Room" />
+                              </div>
+                            </div>
+                            <div class="scrollstrike-arrow" style="border-top-color:#be123c;"></div>
+                          </div>
+                        </mark>
+                        fit best in your living room.
+                      </li>
+                      <li>
+                        <strong>Table Lamps:</strong> Position on side tables flanking the sofa or on a console table. Set the height so the bottom edge of the lampshade aligns with eye level when seated to prevent direct glare.
+                      </li>
+                    </ul>
+                    <h5 class="demo-section-title">3. Surface &amp; Tabletop Decor</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Decorative Trays:</strong> Place on the center of coffee tables or ottomans. Grouping smaller accessories like remotes, coasters, and candles inside a tray prevents tabletop clutter while creating a neat focal point.
+                      </li>
+                      <li>
+                        <strong>Coffee Table Books &amp; Vases:</strong> Stack 2 to 3 large hardcovers on a coffee table, topped with a medium-sized ceramic vase. Varying the height of these items creates depth and visual texture on flat surfaces.
+                      </li>
+                    </ul>
+                    <div class="demo-checklist-card">
+                      <h4>Key Living Room Decor Checklist</h4>
+                      <ul class="demo-list" style="margin-bottom:0;">
+                        <li><strong>Proportional Area Rug:</strong> Anchors all main seating pieces together seamlessly.</li>
+                        <li><strong>Corner Lighting Solution:</strong> Uses floor lamps to fill empty room angles and balance out your lighting scheme.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="iphone-home-indicator"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- D. ANY CUSTOM HEX COLOR -->
+        <div class="showcase-row" data-demo="pro-custom">
+          <div class="showcase-text-col">
+            <span class="showcase-eyebrow">04 • Custom Hex Color</span>
+            <h3 class="showcase-heading">Any custom hex color</h3>
+            <p class="showcase-desc">
+              Pick any custom brand hex color using the interactive 2D color picker so every highlighter note matches your website aesthetic.
+            </p>
+            <div class="showcase-pill-row">
+              <span class="showcase-meta-pill"><span class="showcase-meta-dot" style="background:#7c2d12;"></span> Custom Hex: #7C2D12</span>
+              <button type="button" class="replay-demo-btn" onclick="replayProDemo('pro-custom')">↻ Replay</button>
+            </div>
+          </div>
+
+          <div class="showcase-device-col">
+            <div class="device-frame-wrapper">
+              <span class="iphone-side-btn iphone-btn-silent"></span>
+              <span class="iphone-side-btn iphone-btn-vol-up"></span>
+              <span class="iphone-side-btn iphone-btn-vol-down"></span>
+              <span class="iphone-side-btn iphone-btn-power"></span>
+              <div class="iphone-dynamic-island"></div>
+              <div class="device-frame-top-bar">
+                <div class="device-camera-notch"></div>
+              </div>
+              <div class="demo-card-container">
+                <div class="browser-content-viewport" id="viewport-pro-custom">
+                  <div class="demo-hud-badge" id="hud-pro-custom">
+                    <span class="demo-hud-dot" style="background:#f97316;"></span>
+                    <span id="hud-text-pro-custom">Hex: #7C2D12</span>
+                  </div>
+                  <div class="demo-scroll-body" id="scroll-pro-custom">
+                    <h4 class="demo-blog-title">Complete Living Room Decor Guide: Ideas, Items &amp; Placement Rules</h4>
+                    <p class="demo-intro">
+                      A well-decorated living room balances functional layouts, correct proportions, and layered accents. Below is a complete guide breaking down essential decor categories and specific items, along with exact rules on where and how to place them.
+                    </p>
+                    <h5 class="demo-section-title">1. Wall Art &amp; Mirrors</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Large Statement Canvas / Framed Prints:</strong> Hang directly above the main sofa or on the primary focal wall. Position the center of the frame at eye level (57 to 60 inches from the floor) and ensure its width spans about two-thirds of the sofa’s width to maintain visual balance.
+                      </li>
+                      <li>
+                        <strong>Gallery Wall Set:</strong> Arrange on an expansive empty wall opposite the seating area. Maintain a consistent 2 to 3-inch gap between individual frames to keep the arrangement unified and intentionally structured.
+                      </li>
+                      <li>
+                        <strong>Accent Mirrors:</strong> Mount opposite windows or adjacent to major light sources. Reflecting natural light throughout the room opens up tight visual angles and makes smaller living spaces feel larger.
+                      </li>
+                    </ul>
+                    <h5 class="demo-section-title">2. Lighting &amp; Fixtures</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Ceiling Pendant / Chandelier:</strong> Mount centrally over the main seating cluster or coffee table. Ensure the bottom of the fixture hangs at least 7 feet above the floor to provide ambient light without obstructing movement.
+                      </li>
+                      <li>
+                        <strong>Corner Floor Lighting:</strong> Place tall floor lamps directly near empty room corners. Positioning a floor lamp at a corner space anchors an otherwise unused area, draws the eye upward to emphasize ceiling height, and eliminates harsh visual dead zones to make the entire layout feel finished and balanced. You can explore top options on Amazon, Walmart, and other retailers to see which
+                        <mark class="scrollstrike-trigger-word" id="trigger-pro-custom">
+                          <a class="demo-affiliate-link" href="#" onclick="return false;">floor lamps for corner space</a>
+                          <div class="scrollstrike-tooltip-box" id="tooltip-pro-custom" style="background-color:#7c2d12;">
+                            <span class="scrollstrike-close-btn">✕</span>
+                            <div class="scrollstrike-content">
+                              <p>Discover 15 top-rated corner floor lamps for warm living room lighting.</p>
+                              <div class="vini-img-wrapper">
+                                <img src="media/asset/sample-image.png" alt="15 Best Corner Floor Lamps for Living Room" />
+                              </div>
+                            </div>
+                            <div class="scrollstrike-arrow" style="border-top-color:#7c2d12;"></div>
+                          </div>
+                        </mark>
+                        fit best in your living room.
+                      </li>
+                      <li>
+                        <strong>Table Lamps:</strong> Position on side tables flanking the sofa or on a console table. Set the height so the bottom edge of the lampshade aligns with eye level when seated to prevent direct glare.
+                      </li>
+                    </ul>
+                    <h5 class="demo-section-title">3. Surface &amp; Tabletop Decor</h5>
+                    <ul class="demo-list">
+                      <li>
+                        <strong>Decorative Trays:</strong> Place on the center of coffee tables or ottomans. Grouping smaller accessories like remotes, coasters, and candles inside a tray prevents tabletop clutter while creating a neat focal point.
+                      </li>
+                      <li>
+                        <strong>Coffee Table Books &amp; Vases:</strong> Stack 2 to 3 large hardcovers on a coffee table, topped with a medium-sized ceramic vase. Varying the height of these items creates depth and visual texture on flat surfaces.
+                      </li>
+                    </ul>
+                    <div class="demo-checklist-card">
+                      <h4>Key Living Room Decor Checklist</h4>
+                      <ul class="demo-list" style="margin-bottom:0;">
+                        <li><strong>Proportional Area Rug:</strong> Anchors all main seating pieces together seamlessly.</li>
+                        <li><strong>Corner Lighting Solution:</strong> Uses floor lamps to fill empty room angles and balance out your lighting scheme.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="iphone-home-indicator"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       EXISTING SECTIONS KEPT BELOW AS-IS
+       ====================================================================== -->
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center">
+        Why ScrollStrike?
+      </h2>
+      <div class="problem-solution-stack">
+        <div class="ps-card ps-card-problem">
+          <span class="ps-label ps-label-problem">Problem</span>
+          <h3 class="ps-statement">
+            Your readers
+            <span class="ps-highlight-red">ignore affiliate links</span>
+            while scrolling through posts, leading to lost clicks and revenue.
+          </h3>
+        </div>
+        <div class="ps-card ps-card-solution">
+          <span class="ps-label ps-label-solution">Solution</span>
+          <h3 class="ps-statement">
+            ScrollStrike
+            <span class="ps-highlight-blue">automatically highlights your links</span>
+            as readers scroll down, making your recommendations impossible to miss.
+          </h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-gray-section">
+    <div class="container">
+      <h2 class="section-title text-center">
+        Features
+      </h2>
+      <div class="expandable-card">
+        <div class="expandable-content vertical-stack" id="content-features">
+          <!-- Feature 1 -->
+          <div class="feature-card-centered">
+            <div class="feature-info-centered">
+              <span class="black-label">Feature 1</span>
+              <h3 class="feature-heading">
+                Add Highlighter Notes Instantly
+              </h3>
+              <p class="feature-desc">
+                Attach context, previews, or images to any link in seconds while writing your post—no extra setup
+                required.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-gutenburge.png" alt="Add Highlighter Notes Instantly"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Feature 2 -->
+          <div class="feature-card-centered">
+            <div class="feature-info-centered">
+              <span class="black-label">Feature 2</span>
+              <h3 class="feature-heading">
+                Live Preview Studio
+              </h3>
+              <p class="feature-desc">
+                See exactly how your highlighter looks before publishing it on your site.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-studio.png" alt="Live Preview Studio"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Feature 3 -->
+          <div class="feature-card-centered">
+            <div class="feature-info-centered">
+              <span class="black-label">Feature 3</span>
+              <h3 class="feature-heading">
+                Ready-Made &amp; Custom Colors
+              </h3>
+              <p class="feature-desc">
+                Choose any color for your highlighter note—use ready-made presets or pick your own custom brand color.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-colors.png" alt="Ready-Made &amp; Custom Colors"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Feature 4 -->
+          <div class="feature-card-centered">
+            <div class="feature-info-centered">
+              <span class="black-label">Feature 4</span>
+              <h3 class="feature-heading">
+                Delay Time
+              </h3>
+              <p class="feature-desc">
+                Control how many seconds to wait before showing the note. The countdown begins only when the visitor
+                actually reaches the link while reading.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-delay.png" alt="Delay Time" class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Feature 5 -->
+          <div class="feature-card-centered">
+            <div class="feature-info-centered">
+              <span class="black-label">Feature 5</span>
+              <h3 class="feature-heading">
+                Focus Mode (Background Blur)
+              </h3>
+              <p class="feature-desc">
+                When a visitor scrolls to your link, the background softly dims and blurs so their full attention goes
+                straight to your recommendation.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-dim.png" alt="Focus Mode (Background Blur)"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Feature 6 -->
+          <div class="feature-card-centered">
+            <div class="feature-info-centered">
+              <span class="black-label">Feature 6</span>
+              <h3 class="feature-heading">
+                Display Frequency
+              </h3>
+              <p class="feature-desc">
+                Control whether a repeat visitor sees the same highlighter note again on their next visit to the same
+                page.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-frequency.png" alt="Display Frequency Rules"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Feature 7 -->
+          <div class="feature-card-centered">
+            <div class="feature-info-centered">
+              <span class="black-label">Feature 7</span>
+              <h3 class="feature-heading">
+                Highlighter Library &amp; Reuse
+              </h3>
+              <p class="feature-desc">
+                Your notes are automatically saved to your library—reuse them on any link across different posts with a
+                single click.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-reuse.png" alt="Highlighter Library &amp; Reuse"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Feature 8 -->
+          <div class="feature-card-centered">
+            <div class="feature-info-centered">
+              <span class="black-label">Feature 8</span>
+              <h3 class="feature-heading">
+                Deployment Tracker
+              </h3>
+              <p class="feature-desc">
+                Click the &quot;Linked Pages&quot; button to view the full list of posts and pages where that
+                highlighter note is currently running.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-deploytrack.png" alt="Deployment Tracker"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+        </div>
+        <div class="expand-btn-wrap">
+          <button onclick="toggleCard('features', this)" class="toggle-btn">
+            <span class="btn-text">View More</span>
+            <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center">
+        How to Use ScrollStrike
+      </h2>
+      <div class="expandable-card">
+        <div class="expandable-content vertical-stack" id="content-howto">
+          <!-- Step 1 -->
+          <div class="step-card-centered">
+            <div class="step-info-centered">
+              <div class="step-number-badge">1</div>
+              <h3 class="step-title">
+                Open Your Post &amp; Select Link Text
+              </h3>
+              <p class="step-desc">
+                Open any blog post in the WordPress editor and select the linked text where you want your note to
+                appear.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-select-text.png"
+                alt="Step 1: Open Your Post &amp; Select Link Text" class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Step 2 -->
+          <div class="step-card-centered">
+            <div class="step-info-centered">
+              <div class="step-number-badge">2</div>
+              <h3 class="step-title">
+                Click the ScrollStrike Button
+              </h3>
+              <p class="step-desc">
+                Click the ScrollStrike highlighter icon directly inside the editor toolbar to open the studio.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-click.png" alt="Step 2: Click the ScrollStrike Button"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Step 3 -->
+          <div class="step-card-centered">
+            <div class="step-info-centered">
+              <div class="step-number-badge">3</div>
+              <h3 class="step-title">
+                Add Note Text or Image
+              </h3>
+              <p class="step-desc">
+                Type your message or insert an image into the note box to add context to your recommendation.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-write-note.png" alt="Step 3: Add Note Text or Image"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Step 4 -->
+          <div class="step-card-centered">
+            <div class="step-info-centered">
+              <div class="step-number-badge">4</div>
+              <h3 class="step-title">
+                Choose Color, Delay &amp; Settings
+              </h3>
+              <p class="step-desc">
+                Pick a highlighter color, set your trigger delay, adjust frequency, or enable focus mode with the live
+                preview.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-setting.png" alt="Step 4: Choose Color, Delay &amp; Settings"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+          <!-- Step 5 -->
+          <div class="step-card-centered">
+            <div class="step-info-centered">
+              <div class="step-number-badge">5</div>
+              <h3 class="step-title">
+                Deploy Highlighter
+              </h3>
+              <p class="step-desc">
+                Click &quot;Deploy Highlighter&quot; to attach your note, then publish or update your post.
+              </p>
+            </div>
+            <div class="step-screenshot-wrap">
+              <img src="media/screenshot/scrollstrike-deploy.png" alt="Step 5: Deploy Highlighter"
+                class="step-screenshot-img" />
+            </div>
+          </div>
+        </div>
+        <div class="expand-btn-wrap">
+          <button onclick="toggleCard('howto', this)" class="toggle-btn">
+            <span class="btn-text">View More</span>
+            <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLEAN DIRECT DOWNLOAD CTA BANNER -->
+  <section class="section-padding bg-gray-section" id="download-cta">
+    <div class="container">
+      <div class="cta-banner-card">
+        <h2 class="cta-banner-title">
+          Ready to Boost Your Affiliate Link Clicks?
+        </h2>
+        <p class="cta-banner-sub">
+          Download ScrollStrike and start highlighting your recommendations in minutes.
+        </p>
+        <div class="cta-btn-wrap">
+          <a class="btn btn-primary btn-summary-download" href="downloads/ScrollStrike.zip">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Free Download Plugin</span>
+          </a>
+          <p class="summary-micro-copy">Instant .zip download • Compatible with WordPress 6.0+ • 100% Free</p>
+        </div>
+
+        <div class="lite-bridge-strip">
+          Only need simple animated text &amp; underline highlights without notes?
+          <a href="index.html">Explore Lite Version →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding" id="faqs">
+    <div class="container">
+      <h2 class="section-title text-center">
+        Frequently Asked Questions
+      </h2>
+      <div class="faq-wrapper">
+        <aside aria-label="Frequently Asked Questions" class="faq-card">
+          <!-- Question 1 -->
+          <details open="">
+            <summary>What does ScrollStrike do?</summary>
+            <div class="faq-answer">
+              <p>
+                ScrollStrike automatically triggers a custom highlighter note directly over your target affiliate links the exact moment a visitor scrolls them into view.
+              </p>
+              <p>
+                It helps capture reader attention on your recommendations and prevents hyperlink text from being ignored during blog reading.
+              </p>
+            </div>
+          </details>
+
+          <!-- Question 2 -->
+          <details>
+            <summary>How do I create a highlighter note on a link in WordPress?</summary>
+            <div class="faq-answer">
+              <p>
+                Open any article or page inside the Gutenberg block editor, highlight your target link text, and click
+                the ScrollStrike icon on your toolbar.
+              </p>
+              <p>
+                This opens the live studio where you can write your message, insert an optional image preview, pick your
+                highlighter colors, and set trigger delays.
+              </p>
+              <p>
+                Click <strong>Deploy Highlighter</strong>, update your post, and you're good to go!
+              </p>
+            </div>
+          </details>
+
+          <!-- Question 3 -->
+          <details>
+            <summary>Can I preview the highlighter note before publishing?</summary>
+            <div class="faq-answer">
+              <p>
+                Yes, absolutely. The built-in studio features a real-time Live Preview pane right beside your controls.
+              </p>
+              <p>
+                As you type copy, upload images, switch colors, or test Focus Mode, you see the exact appearance and
+                layout visitors will experience on your live website.
+              </p>
+            </div>
+          </details>
+
+          <!-- Question 4 -->
+          <details>
+            <summary>How do I see the highlighter note in action on my published post?</summary>
+            <div class="faq-answer">
+              <p>
+                Simply visit your published post URL in any standard browser window.
+              </p>
+              <p>
+                As you scroll through the article content and cross the target link's position on the screen,
+                ScrollStrike triggers the highlighter note automatically.
+              </p>
+            </div>
+          </details>
+
+          <!-- Question 5 -->
+          <details>
+            <summary>Is ScrollStrike completely free to try?</summary>
+            <div class="faq-answer">
+              <p>
+                Yes! You can download and install ScrollStrike completely free. It lets you create and test highlighter notes directly on your site without any upfront payment or credit card required.
+              </p>
+              <p>
+                If you ever need unlimited highlighters or advanced features, you can easily upgrade to Pro right from inside your WordPress dashboard.
+              </p>
+            </div>
+          </details>
+
+          <!-- Question 6 -->
+          <details>
+            <summary>Will ScrollStrike slow down my website?</summary>
+            <div class="faq-answer">
+              <p>
+                Not at all. ScrollStrike is engineered for maximum performance and speed.
+              </p>
+              <p>
+                Its ultra-lightweight scripts only execute on specific posts where an active highlighter has been
+                configured. Every other page across your site remains completely untouched.
+              </p>
+            </div>
+          </details>
+
+          <!-- Question 7 -->
+          <details>
+            <summary>Which WordPress editors does ScrollStrike support?</summary>
+            <div class="faq-answer">
+              <p>
+                ScrollStrike is built natively for the WordPress Block Editor (Gutenberg).
+              </p>
+              <p>
+                You manage all your highlighters, links, images, and delays directly inside your natural post and page
+                editing screen without switching between menus.
+              </p>
+            </div>
+          </details>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <a class="btn btn-primary sticky-bottom-btn" href="downloads/ScrollStrike.zip" id="stickyDownloadBtn">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+      <polyline points="7 10 12 15 17 10"></polyline>
+      <line x1="12" y1="15" x2="12" y2="3"></line>
+    </svg>
+    <span>Free Download Plugin</span>
+  </a>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html">Lite Version</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="contact.html">Contact</a>
+        <a href="affiliate.html">Affiliate</a>
+        <a href="partner-assets.html">Media Kit</a>
+      </div>
+      <p>
+        © 2026 FegoPics. Simple link highlighters for WordPress.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. EXPAND / COLLAPSE TOGGLE HANDLER (FEATURES & HOW TO USE)
+    // =========================================================================
+    function toggleCard(id, btn) {
+      const content = document.getElementById('content-' + id);
+      const textSpan = btn.querySelector('.btn-text');
+      const isOpen = content.classList.contains('is-open');
+
+      if (isOpen) {
+        content.classList.remove('is-open');
+        textSpan.textContent = 'View More';
+        btn.classList.remove('is-open');
+
+        const rect = content.getBoundingClientRect();
+        if (rect.top < 0) {
+          content.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      } else {
+        content.classList.add('is-open');
+        textSpan.textContent = 'Show Less';
+        btn.classList.add('is-open');
+      }
+    }
+
+    // =========================================================================
+    // 2. FOCUS MODE XOR SPOTLIGHT HOLE CALCULATOR (EXACT MATCH TO PLUGIN)
+    // =========================================================================
+    function updateDemoSpotlightHole(triggerEl, scrollBodyEl, overlayEl) {
+      if (!triggerEl || !scrollBodyEl || !overlayEl) return;
+
+      const triggerRect = triggerEl.getBoundingClientRect();
+      const bodyRect = scrollBodyEl.getBoundingClientRect();
+
+      const relLeft = triggerRect.left - bodyRect.left;
+      const relTop = triggerRect.top - bodyRect.top;
+
+      const isMobile = window.innerWidth <= 767;
+      const padX = isMobile ? 14 : 26;
+      const padTop = isMobile ? 18 : 22;
+      const padBottom = isMobile ? 12 : 16;
+
+      const holeX = Math.max(0, relLeft - padX);
+      const holeY = Math.max(0, relTop - padTop);
+      const holeW = triggerRect.width + (padX * 2);
+      const holeH = triggerRect.height + padTop + padBottom;
+
+      overlayEl.style.setProperty('--hole-x', `${holeX}px`);
+      overlayEl.style.setProperty('--hole-y', `${holeY}px`);
+      overlayEl.style.setProperty('--hole-w', `${holeW}px`);
+      overlayEl.style.setProperty('--hole-h', `${holeH}px`);
+    }
+
+    // =========================================================================
+    // 3. MULTI-LINE TOOLTIP ALIGNMENT & CLAMPING ENGINE
+    // =========================================================================
+    function showProTooltip(triggerEl, tooltipEl, viewportEl) {
+      if (!triggerEl || !tooltipEl || !viewportEl) return;
+
+      const arrowEl = tooltipEl.querySelector('.scrollstrike-arrow');
+      tooltipEl.style.transition = 'none';
+
+      const lineRects = triggerEl.getClientRects();
+      const triggerRect = triggerEl.getBoundingClientRect();
+      const firstLineRect = lineRects.length > 0 ? lineRects[0] : triggerRect;
+
+      let majorityLine = firstLineRect;
+      for (let i = 1; i < lineRects.length; i++) {
+        if (lineRects[i].width > majorityLine.width) {
+          majorityLine = lineRects[i];
+        }
+      }
+
+      const verticalDeltaY = majorityLine.top - firstLineRect.top;
+      const majorityCenterOffset = (majorityLine.left + (majorityLine.width / 2)) - firstLineRect.left;
+
+      tooltipEl.style.left = `${majorityCenterOffset}px`;
+      tooltipEl.style.transform = `translateX(-50%) translateY(${verticalDeltaY}px)`;
+      void tooltipEl.offsetWidth;
+
+      const boxRect = tooltipEl.getBoundingClientRect();
+      const vpRect = viewportEl.getBoundingClientRect();
+      const margin = 12;
+      let shift = 0;
+
+      if (boxRect.right > vpRect.right - margin) {
+        shift = boxRect.right - (vpRect.right - margin);
+      }
+      if (boxRect.left - shift < vpRect.left + margin) {
+        shift = boxRect.left - (vpRect.left + margin);
+      }
+
+      const finalTransformX = `calc(-50% - ${shift}px)`;
+
+      if (arrowEl) {
+        const targetCenter = majorityLine.left + (majorityLine.width / 2);
+        const visualLeft = boxRect.left - shift;
+        let arrowX = targetCenter - visualLeft;
+        arrowX = Math.max(18, Math.min(arrowX, Math.max(18, boxRect.width - 18)));
+        arrowEl.style.left = `${arrowX}px`;
+        arrowEl.style.transform = 'translateX(-50%)';
+      }
+
+      tooltipEl.style.transform = `translateX(${finalTransformX}) translateY(${verticalDeltaY + 10}px)`;
+      void tooltipEl.offsetWidth;
+
+      tooltipEl.style.transition = 'opacity 0.4s ease, transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+      tooltipEl.style.transform = `translateX(${finalTransformX}) translateY(${verticalDeltaY}px)`;
+      tooltipEl.classList.add('is-visible');
+    }
+
+    // =========================================================================
+    // 4. DEVICE VIEWPORT SCROLL & PRO DEMO CONTROLLER
+    // =========================================================================
+    const proDemoConfigs = {
+      'pro-note': { triggerDelay: 300, focusMode: false },
+      'pro-focus': { triggerDelay: 350, focusMode: true, hudId: 'hud-text-pro-focus' },
+      'pro-delay': { triggerDelay: 3500, focusMode: false, hasDelayHud: true, hudId: 'hud-text-pro-delay' },
+      'pro-custom': { triggerDelay: 300, focusMode: false, hudId: 'hud-text-pro-custom' }
+    };
+
+    const proDemoTimers = {};
+
+    function resetProDemoInstant(key) {
+      const scrollBody = document.getElementById('scroll-' + key);
+      const triggerEl = document.getElementById('trigger-' + key);
+      const tooltipEl = document.getElementById('tooltip-' + key);
+      const overlayEl = document.getElementById('overlay-' + key);
+
+      if (proDemoTimers[key]) {
+        proDemoTimers[key].forEach(t => clearTimeout(t));
+      }
+      proDemoTimers[key] = [];
+
+      if (scrollBody) {
+        scrollBody.style.transition = 'none';
+        scrollBody.style.transform = 'translateY(0px)';
+      }
+
+      if (tooltipEl) {
+        tooltipEl.style.transition = 'none';
+        tooltipEl.classList.remove('is-visible');
+      }
+
+      if (triggerEl) {
+        triggerEl.classList.remove('ss-focus-elevated');
+      }
+
+      if (overlayEl) {
+        overlayEl.classList.remove('is-active');
+      }
+    }
+
+    function playProDemo(key) {
+      const cfg = proDemoConfigs[key];
+      const viewport = document.getElementById('viewport-' + key);
+      const scrollBody = document.getElementById('scroll-' + key);
+      const triggerEl = document.getElementById('trigger-' + key);
+      const tooltipEl = document.getElementById('tooltip-' + key);
+      const overlayEl = document.getElementById('overlay-' + key);
+      const hudTextEl = cfg && cfg.hudId ? document.getElementById(cfg.hudId) : null;
+
+      if (!cfg || !viewport || !scrollBody || !triggerEl || !tooltipEl) return;
+
+      resetProDemoInstant(key);
+
+      if (hudTextEl) {
+        hudTextEl.textContent = key === 'pro-custom' ? 'Hex: #7C2D12' : 'Scrolling…';
+      }
+
+      const tStart = setTimeout(() => {
+        const triggerRect = triggerEl.getBoundingClientRect();
+        const vpRect = viewport.getBoundingClientRect();
+
+        // Match exact original shared pro-version scroll multiplier (0.7 mobile, 0.65 tablet/desktop)
+        const offsetMultiplier = window.innerWidth <= 767 ? 0.7 : 0.65;
+        const targetOffset = Math.max(0, (triggerRect.top - vpRect.top) - (viewport.clientHeight * offsetMultiplier));
+
+        scrollBody.style.transition = 'transform 1.4s cubic-bezier(0.4, 0, 0.2, 1)';
+        scrollBody.style.transform = `translateY(-${targetOffset}px)`;
+
+        const scrollArriveMs = 1150;
+
+        if (cfg.hasDelayHud && hudTextEl) {
+          const steps = ['3.5s', '2.5s', '1.5s', '0.5s'];
+          steps.forEach((label, idx) => {
+            const tTick = setTimeout(() => {
+              hudTextEl.textContent = `Delay: ${label}…`;
+            }, scrollArriveMs + (idx * 1000));
+            proDemoTimers[key].push(tTick);
+          });
+        }
+
+        const tShow = setTimeout(() => {
+          if (cfg.focusMode && overlayEl) {
+            triggerEl.classList.add('ss-focus-elevated');
+            updateDemoSpotlightHole(triggerEl, scrollBody, overlayEl);
+            overlayEl.classList.add('is-active');
+            if (hudTextEl) hudTextEl.textContent = 'Focus Mode ON';
+          } else if (cfg.hasDelayHud && hudTextEl) {
+            hudTextEl.textContent = 'Triggered!';
+          }
+
+          showProTooltip(triggerEl, tooltipEl, viewport);
+        }, scrollArriveMs + cfg.triggerDelay);
+
+        proDemoTimers[key].push(tShow);
+      }, 220);
+
+      proDemoTimers[key].push(tStart);
+    }
+
+    function replayProDemo(key) {
+      playProDemo(key);
+    }
+
+    // =========================================================================
+    // 5. INTERSECTION OBSERVERS (DEVICES, STICKY NAV LINK & DOWNLOAD CTA)
+    // =========================================================================
+    document.addEventListener('DOMContentLoaded', function () {
+      const rows = document.querySelectorAll('.showcase-row[data-demo]');
+
+      const rowObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          const key = entry.target.getAttribute('data-demo');
+          if (!key) return;
+          if (entry.isIntersecting) {
+            playProDemo(key);
+          } else {
+            resetProDemoInstant(key);
+          }
+        });
+      }, { threshold: 0.28 });
+
+      rows.forEach(row => rowObserver.observe(row));
+
+      // Show right-side "Lite Version" link in sticky navbar when switcher links scroll away
+      const versionSwitcherBar = document.getElementById('versionSwitcherBar');
+      const navScrollLiteLink = document.getElementById('navScrollLiteLink');
+
+      if (versionSwitcherBar && navScrollLiteLink) {
+        const navLinkObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) {
+              navScrollLiteLink.classList.add('is-visible');
+            } else {
+              navScrollLiteLink.classList.remove('is-visible');
+            }
+          });
+        }, { threshold: 0 });
+
+        navLinkObserver.observe(versionSwitcherBar);
+      }
+
+      // Sticky bottom-right download button
+      const heroDownloadBtn = document.getElementById('mainHeroDownloadBtn');
+      const stickyDownloadBtn = document.getElementById('stickyDownloadBtn');
+
+      if (heroDownloadBtn && stickyDownloadBtn) {
+        const btnObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) {
+              stickyDownloadBtn.classList.add('visible');
+            } else {
+              stickyDownloadBtn.classList.remove('visible');
+            }
+          });
+        }, { threshold: 0 });
+
+        btnObserver.observe(heroDownloadBtn);
+      }
+    });
+  </script>
+</body>
+
+</html>
