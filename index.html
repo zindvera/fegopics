@@ -5,14 +5,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>
-    ScrollStrike Lite – Animated Text &amp; Underline Highlighter for WordPress
+    FegoPics Animated Text Highlighter for WordPress
   </title>
 
   <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
     })(window, document, "clarity", "script", "z3lxk7gkv8");
   </script>
 
@@ -180,6 +180,7 @@
       text-decoration: underline;
       text-underline-offset: 4px;
     }
+
     /* Clean side-by-side blue links directly below navbar (centered horizontally) */
     .version-switcher-row {
       display: flex;
@@ -258,7 +259,7 @@
       text-transform: uppercase;
       letter-spacing: 1px;
       color: var(--primary);
-      margin-top: 2px;
+      margin-top: 6px;
     }
 
     .hero-title {
@@ -537,7 +538,7 @@
     }
 
     /* ==========================================================================
-         7. EXACT SCROLLSTRIKE LITE HIGHLIGHT & LINE-BY-LINE SWEEP ENGINE
+         7. EXACT FEGOPICS HIGHLIGHT & LINE-BY-LINE SWEEP ENGINE
          ========================================================================== */
     .sslt-demo-mark {
       display: inline;
@@ -548,7 +549,7 @@
       box-decoration-break: clone;
       -webkit-box-decoration-break: clone;
       background-image: linear-gradient(to right, var(--sslt-ul, transparent), var(--sslt-ul, transparent)),
-                        linear-gradient(to right, var(--sslt-bg, transparent), var(--sslt-bg, transparent));
+        linear-gradient(to right, var(--sslt-bg, transparent), var(--sslt-bg, transparent));
       background-size: 0% 3px, 0% 100%;
       background-position: 0 100%, 0 0;
       background-repeat: no-repeat;
@@ -578,7 +579,7 @@
       box-decoration-break: clone;
       -webkit-box-decoration-break: clone;
       background-image: linear-gradient(to right, var(--sslt-ul, transparent), var(--sslt-ul, transparent)),
-                        linear-gradient(to right, var(--sslt-bg, transparent), var(--sslt-bg, transparent));
+        linear-gradient(to right, var(--sslt-bg, transparent), var(--sslt-bg, transparent));
       background-size: 0% 3px, 0% 100%;
       background-position: 0 100%, 0 0;
       background-repeat: no-repeat;
@@ -676,7 +677,7 @@
     .ps-statement {
       font-size: 24px;
       font-weight: 700;
-      line-height: 1.42;
+      line-height: 1.48;
       letter-spacing: -0.4px;
       color: #1e293b;
       max-width: 680px;
@@ -687,103 +688,20 @@
       font-weight: 800;
     }
 
+    /* Scroll-triggered FegoPics highlight inside Solution statement */
     .ps-highlight-black {
-      color: #000000;
+      color: #0f172a;
       font-weight: 800;
-      background: #fef08a;
-      padding: 0 6px;
-      border-radius: 4px;
+      padding: 2px 5px 5px 5px;
+    }
+
+    .ps-highlight-black .sslt-line {
+      padding: 2px 3px 5px 3px;
+      border-radius: 3px;
     }
 
     /* ==========================================================================
-         9. EXTRA LITE FEATURES & STEPS
-         ========================================================================== */
-    .extra-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-      margin-top: 84px;
-    }
-
-    .extra-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 26px 22px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .extra-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: #fff7ed;
-      color: var(--primary);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 18px;
-      margin-bottom: 14px;
-    }
-
-    .extra-card h3 {
-      font-size: 18px;
-      font-weight: 800;
-      color: var(--text-black);
-      margin-bottom: 6px;
-    }
-
-    .extra-card p {
-      font-size: 15px;
-      color: var(--text-body);
-      line-height: 1.55;
-    }
-
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .step-box {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 26px 22px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .step-number-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 38px;
-      height: 38px;
-      background: #ffedd5;
-      color: var(--primary);
-      font-size: 17px;
-      font-weight: 800;
-      border-radius: 50%;
-      margin-bottom: 14px;
-    }
-
-    .step-box h3 {
-      font-size: 18px;
-      font-weight: 800;
-      color: var(--text-black);
-      margin-bottom: 8px;
-      line-height: 1.3;
-    }
-
-    .step-box p {
-      font-size: 15px;
-      color: var(--text-body);
-      line-height: 1.55;
-    }
-
-    /* ==========================================================================
-         10. DOWNLOAD CTA BANNER & FAQ
+         9. DOWNLOAD CTA BANNER & FAQ
          ========================================================================== */
     .cta-banner-card {
       background: #ffffff;
@@ -920,7 +838,7 @@
     }
 
     /* ==========================================================================
-         11. STICKY BOTTOM-RIGHT DOWNLOAD BUTTON & FOOTER
+         10. STICKY BOTTOM-RIGHT DOWNLOAD BUTTON & FOOTER
          ========================================================================== */
     .sticky-bottom-btn {
       position: fixed;
@@ -970,7 +888,7 @@
     }
 
     /* ==========================================================================
-         12. RESPONSIVE MEDIA QUERIES (IPAD ON TABLET/DESKTOP, IPHONE ON MOBILE)
+         11. RESPONSIVE MEDIA QUERIES (IPAD ON TABLET/DESKTOP, IPHONE ON MOBILE)
          ========================================================================== */
     @media (min-width: 768px) and (max-width: 1100px) {
       .showcase-row {
@@ -993,11 +911,6 @@
         width: 92%;
         max-width: 620px;
         margin: 0 auto;
-      }
-
-      .extra-grid,
-      .steps-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
@@ -1187,11 +1100,6 @@
       }
 
       .demo-scroll-body {
-        padding: 60px 18px 320px 18px !important;
-        font-size: 15.5px !important;
-      }
-
-      .demo-scroll-body {
         padding: 58px 15px 340px 15px !important;
         font-size: 15px !important;
       }
@@ -1234,21 +1142,6 @@
 
       .ps-statement {
         font-size: 21px;
-      }
-
-      .extra-grid,
-      .steps-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .extra-card h3,
-      .step-box h3 {
-        font-size: 20px;
-      }
-
-      .extra-card p,
-      .step-box p {
-        font-size: 17px;
       }
 
       #faqs .container {
@@ -1308,9 +1201,9 @@
   <section class="hero-section">
     <div class="hero-header container">
       <div class="hero-brand-wrap">
-        <img src="media/ScrollStrike-logo.jpg" alt="ScrollStrike Lite" class="hero-square-logo" />
+        <img src="media/fegopics.png" alt="FegoPics Animated Text Highlighter" class="hero-square-logo" />
         <div class="wp-plugin-label">
-          <span class="wp-label-title">Lite</span>
+          <span class="wp-label-title">FegoPics</span>
           <span class="wp-label-sub">WordPress Plugin</span>
         </div>
       </div>
@@ -1322,7 +1215,7 @@
         Animate clean marker sweeps and underlines across key sentences as visitors read your WordPress posts.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="downloads/scrollstrike-lite.zip" id="mainHeroDownloadBtn">
+        <a class="btn btn-primary" href="downloads/fegopics.zip" id="mainHeroDownloadBtn">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
             stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -1330,9 +1223,6 @@
             <line x1="12" y1="15" x2="12" y2="3"></line>
           </svg>
           <span>Free Download Plugin</span>
-        </a>
-        <a class="btn btn-outline" href="#what-you-can-do">
-          <span>See How It Works</span>
         </a>
       </div>
     </div>
@@ -1358,7 +1248,8 @@
             <span class="showcase-eyebrow">01 • Background Highlight</span>
             <h3 class="showcase-heading">Target text will be highlighted on scroll</h3>
             <p class="showcase-desc">
-              When your target text comes into view while reading, the background highlight starts automatically from left to right.
+              When your target text comes into view while reading, the background highlight starts automatically from
+              left to right.
             </p>
             <div class="showcase-pill-row">
               <span class="showcase-meta-pill"><span class="showcase-meta-dot"></span> Marker Sweep</span>
@@ -1381,32 +1272,39 @@
                   <div class="demo-scroll-body" id="scroll-hero-bg">
                     <h4 class="demo-blog-title">Complete Living Room Lighting Guide</h4>
                     <p class="demo-intro">
-                      A well-lit living room balances functional layouts, ceiling height, and layered ambient lighting across every seating zone.
+                      A well-lit living room balances functional layouts, ceiling height, and layered ambient lighting
+                      across every seating zone.
                     </p>
                     <h5 class="demo-section-title">1. Overhead &amp; Ambient Fixtures</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Center Ceiling Pendants:</strong> Hang fixtures at least 7 feet above the floor so light spreads evenly without blocking sightlines.
+                        <strong>Center Ceiling Pendants:</strong> Hang fixtures at least 7 feet above the floor so light
+                        spreads evenly without blocking sightlines.
                       </li>
                       <li>
-                        <strong>Recessed Perimeter Lights:</strong> Space warm LEDs evenly along main walkways to eliminate harsh shadows.
+                        <strong>Recessed Perimeter Lights:</strong> Space warm LEDs evenly along main walkways to
+                        eliminate harsh shadows.
                       </li>
                     </ul>
                     <h5 class="demo-section-title">2. Corner Floor Lamps</h5>
                     <ul class="demo-list">
                       <li>
                         <strong>Brighten Dark Corners:</strong> When arranging your main seating area,
-                        <mark class="sslt-demo-mark" id="mark-hero-bg" style="--sslt-bg:#fef08a;--sslt-ul:transparent;">placing a warm floor lamp beside the sofa creates balanced evening lighting</mark>
+                        <mark class="sslt-demo-mark" id="mark-hero-bg"
+                          style="--sslt-bg:#fef08a;--sslt-ul:transparent;">placing a warm floor lamp beside the sofa
+                          creates balanced evening lighting</mark>
                         across the entire room.
                       </li>
                       <li>
-                        <strong>Side Table Lamps:</strong> Align the bottom of the shade with seated eye level to prevent glare.
+                        <strong>Side Table Lamps:</strong> Align the bottom of the shade with seated eye level to
+                        prevent glare.
                       </li>
                     </ul>
                     <h5 class="demo-section-title">3. Accent &amp; Task Lighting</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Reading Nook Sconces:</strong> Mount adjustable wall lamps slightly behind shoulder height for comfortable evening reading.
+                        <strong>Reading Nook Sconces:</strong> Mount adjustable wall lamps slightly behind shoulder
+                        height for comfortable evening reading.
                       </li>
                     </ul>
                   </div>
@@ -1446,22 +1344,27 @@
                   <div class="demo-scroll-body" id="scroll-combo-ul">
                     <h4 class="demo-blog-title">How to Structure Readable Blog Posts</h4>
                     <p class="demo-intro">
-                      Long-form articles lose readers when paragraphs look identical from top to bottom. Clear visual checkpoints guide the eye naturally.
+                      Long-form articles lose readers when paragraphs look identical from top to bottom. Clear visual
+                      checkpoints guide the eye naturally.
                     </p>
                     <h5 class="demo-section-title">1. Scannable Subheadings</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Break Up Long Sections:</strong> Use descriptive H2 and H3 headings every 250 words so readers always know what comes next.
+                        <strong>Break Up Long Sections:</strong> Use descriptive H2 and H3 headings every 250 words so
+                        readers always know what comes next.
                       </li>
                       <li>
-                        <strong>Short Paragraphs:</strong> Keep mobile paragraphs to two or three sentences for effortless scrolling.
+                        <strong>Short Paragraphs:</strong> Keep mobile paragraphs to two or three sentences for
+                        effortless scrolling.
                       </li>
                     </ul>
                     <h5 class="demo-section-title">2. Visual Checkpoints</h5>
                     <ul class="demo-list">
                       <li>
                         <strong>Guide Reader Focus:</strong> Eye-tracking studies show that
-                        <mark class="sslt-demo-mark" id="mark-combo-ul" style="--sslt-bg:#ffedd5;--sslt-ul:#ea580c;">highlighting one key takeaway per section boosts reader retention</mark>
+                        <mark class="sslt-demo-mark" id="mark-combo-ul"
+                          style="--sslt-bg:#ffedd5;--sslt-ul:#ea580c;">highlighting one key takeaway per section boosts
+                          reader retention</mark>
                         on both mobile and desktop.
                       </li>
                       <li>
@@ -1471,7 +1374,8 @@
                     <h5 class="demo-section-title">3. Actionable Conclusions</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Clear Next Steps:</strong> End every section with one practical recommendation readers can apply right away.
+                        <strong>Clear Next Steps:</strong> End every section with one practical recommendation readers
+                        can apply right away.
                       </li>
                     </ul>
                   </div>
@@ -1515,22 +1419,27 @@
                   <div class="demo-scroll-body" id="scroll-delay-demo">
                     <h4 class="demo-blog-title">Why Paced Timing Captures Attention</h4>
                     <p class="demo-intro">
-                      Motion works best when it happens right as the visitor's eyes land on the paragraph—never too early while they are still scrolling fast.
+                      Motion works best when it happens right as the visitor's eyes land on the paragraph—never too
+                      early while they are still scrolling fast.
                     </p>
                     <h5 class="demo-section-title">1. Viewport Entry Detection</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Smart Scroll Trigger:</strong> ScrollStrike Lite watches when your sentence enters the comfortable reading zone.
+                        <strong>Smart Scroll Trigger:</strong> FegoPics watches when your sentence enters the
+                        comfortable reading zone.
                       </li>
                       <li>
-                        <strong>Zero Distraction Above Fold:</strong> Elements stay calm until the visitor actually reaches that part of your story.
+                        <strong>Zero Distraction Above Fold:</strong> Elements stay calm until the visitor actually
+                        reaches that part of your story.
                       </li>
                     </ul>
                     <h5 class="demo-section-title">2. Natural Reading Pace</h5>
                     <ul class="demo-list">
                       <li>
                         <strong>Timed Reveal:</strong> With a 1.2-second delay,
-                        <mark class="sslt-demo-mark" id="mark-delay-demo" style="--sslt-bg:#d1fae5;--sslt-ul:#047857;">the highlight waits until the reader settles onto this line before sweeping</mark>
+                        <mark class="sslt-demo-mark" id="mark-delay-demo"
+                          style="--sslt-bg:#d1fae5;--sslt-ul:#047857;">the highlight waits until the reader settles onto
+                          this line before sweeping</mark>
                         smoothly across.
                       </li>
                       <li>
@@ -1540,7 +1449,8 @@
                     <h5 class="demo-section-title">3. Custom Per-Highlight Control</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Decimal Precision:</strong> Configure 0.3s, 0.8s, or 1.5s individually for every highlight preset.
+                        <strong>Decimal Precision:</strong> Configure 0.3s, 0.8s, or 1.5s individually for every
+                        highlight preset.
                       </li>
                     </ul>
                   </div>
@@ -1580,22 +1490,27 @@
                   <div class="demo-scroll-body" id="scroll-only-ul">
                     <h4 class="demo-blog-title">Minimalist Editorial Typography</h4>
                     <p class="demo-intro">
-                      Design-focused blogs and newsletters often prefer crisp line accents over full marker backgrounds to preserve clean white space.
+                      Design-focused blogs and newsletters often prefer crisp line accents over full marker backgrounds
+                      to preserve clean white space.
                     </p>
                     <h5 class="demo-section-title">1. Independent Toggle Controls</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Full Flexibility:</strong> Background fill and animated underline have separate ON/OFF switches inside the editor studio.
+                        <strong>Full Flexibility:</strong> Background fill and animated underline have separate ON/OFF
+                        switches inside the editor studio.
                       </li>
                       <li>
-                        <strong>Brand Color Matching:</strong> Match your underline color to your theme's primary accent or link palette.
+                        <strong>Brand Color Matching:</strong> Match your underline color to your theme's primary accent
+                        or link palette.
                       </li>
                     </ul>
                     <h5 class="demo-section-title">2. Zero Background Fill</h5>
                     <ul class="demo-list">
                       <li>
                         <strong>Minimalist Accent:</strong> With background fill disabled,
-                        <mark class="sslt-demo-mark" id="mark-only-ul" style="--sslt-bg:transparent;--sslt-ul:#be123c;">a vibrant animated underline glides smoothly beneath your chosen words</mark>
+                        <mark class="sslt-demo-mark" id="mark-only-ul"
+                          style="--sslt-bg:transparent;--sslt-ul:#be123c;">a vibrant animated underline glides smoothly
+                          beneath your chosen words</mark>
                         for clean emphasis.
                       </li>
                       <li>
@@ -1605,7 +1520,8 @@
                     <h5 class="demo-section-title">3. Crisp Rendering on Retina Screens</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Sub-Pixel Precision:</strong> Smooth GPU-accelerated gradients keep every underline sharp on mobile and desktop.
+                        <strong>Sub-Pixel Precision:</strong> Smooth GPU-accelerated gradients keep every underline
+                        sharp on mobile and desktop.
                       </li>
                     </ul>
                   </div>
@@ -1645,22 +1561,27 @@
                   <div class="demo-scroll-body" id="scroll-font-boost">
                     <h4 class="demo-blog-title">Editorial Engagement Case Study</h4>
                     <p class="demo-intro">
-                      When publishing research findings or product verdicts, giving your headline metric a subtle typographic lift draws instant focus.
+                      When publishing research findings or product verdicts, giving your headline metric a subtle
+                      typographic lift draws instant focus.
                     </p>
                     <h5 class="demo-section-title">1. Measuring Reader Scroll Depth</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Baseline Article Test:</strong> Standard static blog posts saw 62% of mobile visitors skim past mid-article summaries.
+                        <strong>Baseline Article Test:</strong> Standard static blog posts saw 62% of mobile visitors
+                        skim past mid-article summaries.
                       </li>
                       <li>
-                        <strong>Interactive Callout Test:</strong> Adding scroll-triggered highlights stopped skimmers right at key conclusions.
+                        <strong>Interactive Callout Test:</strong> Adding scroll-triggered highlights stopped skimmers
+                        right at key conclusions.
                       </li>
                     </ul>
                     <h5 class="demo-section-title">2. Subtle Scale Boost</h5>
                     <ul class="demo-list">
                       <li>
                         <strong>Higher Read Time:</strong> Across our 30-day test,
-                        <mark class="sslt-demo-mark is-boosted" id="mark-font-boost" style="--sslt-bg:#e0f2fe;--sslt-ul:#1e40af;">posts with scroll-animated callouts saw 38% longer time on page</mark>
+                        <mark class="sslt-demo-mark is-boosted" id="mark-font-boost"
+                          style="--sslt-bg:#e0f2fe;--sslt-ul:#1e40af;">posts with scroll-animated callouts saw 38%
+                          longer time on page</mark>
                         than static articles.
                       </li>
                       <li>
@@ -1670,7 +1591,8 @@
                     <h5 class="demo-section-title">3. Optional Per-Highlight Toggle</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>One-Click Control:</strong> Enable Subtle Emphasis Boost only on the key stats you want to stand out most.
+                        <strong>One-Click Control:</strong> Enable Subtle Emphasis Boost only on the key stats you want
+                        to stand out most.
                       </li>
                     </ul>
                   </div>
@@ -1714,22 +1636,27 @@
                   <div class="demo-scroll-body" id="scroll-auto-remove">
                     <h4 class="demo-blog-title">Temporary Spotlight Without Clutter</h4>
                     <p class="demo-intro">
-                      Sometimes you want to nudge the reader's eye toward an important sentence without leaving permanent color blocks across the page.
+                      Sometimes you want to nudge the reader's eye toward an important sentence without leaving
+                      permanent color blocks across the page.
                     </p>
                     <h5 class="demo-section-title">1. Three-Stage Motion Cycle</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Entrance Sweep:</strong> The marker glides left-to-right across each line as the paragraph enters view.
+                        <strong>Entrance Sweep:</strong> The marker glides left-to-right across each line as the
+                        paragraph enters view.
                       </li>
                       <li>
-                        <strong>Comfortable Hold:</strong> Stays visible for your chosen duration so the reader absorbs the message.
+                        <strong>Comfortable Hold:</strong> Stays visible for your chosen duration so the reader absorbs
+                        the message.
                       </li>
                     </ul>
                     <h5 class="demo-section-title">2. Timed Exit Wipe</h5>
                     <ul class="demo-list">
                       <li>
                         <strong>Momentary Focus:</strong> With Auto-Remove on,
-                        <mark class="sslt-demo-mark" id="mark-auto-remove" style="--sslt-bg:#ede9fe;--sslt-ul:#5b21b6;">the highlight illuminates this phrase briefly and then wipes away</mark>
+                        <mark class="sslt-demo-mark" id="mark-auto-remove"
+                          style="--sslt-bg:#ede9fe;--sslt-ul:#5b21b6;">the highlight illuminates this phrase briefly and
+                          then wipes away</mark>
                         after 1.4 seconds.
                       </li>
                       <li>
@@ -1739,7 +1666,8 @@
                     <h5 class="demo-section-title">3. Clean Reading Finish</h5>
                     <ul class="demo-list">
                       <li>
-                        <strong>Zero Lingering Clutter:</strong> Once wiped away, your typography returns seamlessly to its original clean look.
+                        <strong>Zero Lingering Clutter:</strong> Once wiped away, your typography returns seamlessly to
+                        its original clean look.
                       </li>
                     </ul>
                   </div>
@@ -1751,103 +1679,34 @@
         </div>
 
       </div>
-
-      <!-- EXTRA BUILT-IN LITE FEATURES -->
-      <div class="extra-grid">
-        <div class="extra-card">
-          <div class="extra-icon">🎨</div>
-          <h3>Presets &amp; 2D Color Picker</h3>
-          <p>
-            Pick from curated eye-comfort swatches or choose any custom hex color in the visual picker.
-          </p>
-        </div>
-        <div class="extra-card">
-          <div class="extra-icon">📚</div>
-          <h3>Reusable Preset Library</h3>
-          <p>
-            Save highlight styles once and reuse or update them globally across all your posts.
-          </p>
-        </div>
-        <div class="extra-card">
-          <div class="extra-icon">⚡</div>
-          <h3>Link-Safe &amp; Fast</h3>
-          <p>
-            Inline links remain 100% clickable, and scripts load only on posts with active highlights.
-          </p>
-        </div>
-      </div>
     </div>
   </section>
 
   <!-- ======================================================================
-       WHY SCROLLSTRIKE LITE
+       WHY FEGOPICS
        ====================================================================== -->
   <section class="section-padding">
     <div class="container">
       <h2 class="section-title text-center">
-        Why ScrollStrike Lite?
+        Why FegoPics?
       </h2>
       <div class="problem-solution-stack" style="margin-top: 40px;">
         <div class="ps-card ps-card-problem">
           <span class="ps-label ps-label-problem">Problem</span>
           <h3 class="ps-statement">
             Visitors
-            <span class="ps-highlight-orange">skim past your best points</span>
-            when every line looks static.
+            <span class="ps-highlight-orange">leave within seconds</span>
+            when your blog text looks like a flat, static wall.
           </h3>
         </div>
-        <div class="ps-card ps-card-solution">
+        <div class="ps-card ps-card-solution" id="solutionCard">
           <span class="ps-label ps-label-solution">Solution</span>
           <h3 class="ps-statement">
-            ScrollStrike Lite
-            <span class="ps-highlight-black">animates a highlight on scroll</span>
-            the moment readers reach your chosen text.
+            FegoPics
+            <mark class="sslt-demo-mark ps-highlight-black" id="mark-solution-highlight"
+              style="--sslt-bg:#fef9c3;--sslt-ul:#eab308;">helps you highlight important blog text</mark>
+            as people scroll—keeping readers on your blog longer.
           </h3>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       HOW TO USE SCROLLSTRIKE LITE
-       ====================================================================== -->
-  <section class="section-padding bg-gray-section">
-    <div class="container">
-      <h2 class="section-title text-center">
-        How to Use
-      </h2>
-      <p class="section-subtitle text-center">
-        Add scroll-animated highlights in Gutenberg in four quick steps.
-      </p>
-
-      <div class="steps-grid">
-        <div class="step-box">
-          <div class="step-number-badge">1</div>
-          <h3>Select Text</h3>
-          <p>
-            Highlight any phrase in the WordPress Block Editor.
-          </p>
-        </div>
-        <div class="step-box">
-          <div class="step-number-badge">2</div>
-          <h3>Open Studio</h3>
-          <p>
-            Click the ScrollStrike Lite icon in the block toolbar.
-          </p>
-        </div>
-        <div class="step-box">
-          <div class="step-number-badge">3</div>
-          <h3>Pick Style</h3>
-          <p>
-            Set color, underline, delay, font boost, or auto-remove.
-          </p>
-        </div>
-        <div class="step-box">
-          <div class="step-number-badge">4</div>
-          <h3>Publish</h3>
-          <p>
-            Click Deploy Highlight and publish your post.
-          </p>
         </div>
       </div>
     </div>
@@ -1856,17 +1715,17 @@
   <!-- ======================================================================
        DOWNLOAD CTA BANNER
        ====================================================================== -->
-  <section class="section-padding" id="download-cta">
+  <section class="section-padding bg-gray-section" id="download-cta">
     <div class="container">
       <div class="cta-banner-card">
         <h2 class="cta-banner-title">
-          Highlight Key Takeaways on Scroll
+          Keep Readers on Your Blog Longer
         </h2>
         <p class="cta-banner-sub">
-          Download ScrollStrike Lite free and start emphasizing important text today.
+          Download FegoPics free and highlight important blog text on scroll.
         </p>
         <div class="cta-btn-wrap">
-          <a class="btn btn-primary btn-summary-download" href="downloads/scrollstrike-lite.zip">
+          <a class="btn btn-primary btn-summary-download" href="downloads/fegopics.zip">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
               stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -1878,9 +1737,9 @@
           <p class="summary-micro-copy">Unlimited Free Highlights • WordPress 6.2+ • 100% Free</p>
         </div>
 
-        <div class="pro-bridge-strip">
-          Want floating callout notes, images &amp; Focus Mode on affiliate links?
-          <a href="pro-version.html">Explore Pro Version →</a>
+        <div class="pro-bridge-strip" style="text-align: center;">
+          Want to boost affiliate link clicks with floating notes over your hyperlinks on scroll?
+          <a href="pro-version.html" style="display: block; margin-top: 6px;">Explore Pro Version →</a>
         </div>
       </div>
     </div>
@@ -1889,7 +1748,7 @@
   <!-- ======================================================================
        FAQ SECTION
        ====================================================================== -->
-  <section class="section-padding bg-gray-section" id="faqs">
+  <section class="section-padding" id="faqs">
     <div class="container">
       <h2 class="section-title text-center">
         Frequently Asked Questions
@@ -1897,46 +1756,61 @@
       <div class="faq-wrapper" style="margin-top: 44px;">
         <aside aria-label="Frequently Asked Questions" class="faq-card">
           <details open="">
-            <summary>What does ScrollStrike Lite do?</summary>
+            <summary>What does FegoPics do?</summary>
             <div class="faq-answer">
               <p>
-                It animates smooth left-to-right marker highlights and underlines when visitors scroll your chosen text into view.
+                FegoPics helps you highlight important blog text as people scroll—breaking up flat, static text and
+                keeping readers on your blog longer.
               </p>
             </div>
           </details>
 
           <details>
-            <summary>Is ScrollStrike Lite completely free?</summary>
+            <summary>How do I add a highlight to my blog text?</summary>
             <div class="faq-answer">
               <p>
-                Yes. You get unlimited text and underline highlights across all your WordPress posts and pages at zero cost.
+                Inside the WordPress Block Editor (Gutenberg), select the text you want to stand out and apply the
+                FegoPics highlight option from the toolbar—no coding required.
+              </p>
+            </div>
+          </details>
+
+
+          <details>
+            <summary>Is there any limit on how many highlights I can add?</summary>
+            <div class="faq-answer">
+              <p>
+                No. FegoPics is 100% free with unlimited text highlights across all your blog posts and pages.
               </p>
             </div>
           </details>
 
           <details>
-            <summary>Can I animate only an underline without background color?</summary>
+            <summary>Will FegoPics slow down my WordPress site?</summary>
             <div class="faq-answer">
               <p>
-                Yes. Background highlight and animated underline have separate toggles so you can use either one or both together.
+                No. FegoPics is lightweight and runs smoothly on scroll without bloating your pages or hurting site
+                speed.
               </p>
             </div>
           </details>
 
           <details>
-            <summary>How is Pro Version different from Lite Version?</summary>
+            <summary>Does it work properly on mobile screens?</summary>
             <div class="faq-answer">
               <p>
-                Lite Version animates text highlights and underlines. <strong>Pro Version</strong> adds floating callout notes with images over links, Focus Mode background dim/blur, and visitor display frequency controls.
+                Yes. Highlighted blog text adapts cleanly to smaller screens and multi-line wrapped sentences on phones
+                and tablets.
               </p>
             </div>
           </details>
 
           <details>
-            <summary>Will it slow down my site?</summary>
+            <summary>What is the difference between FegoPics and the Pro version?</summary>
             <div class="faq-answer">
               <p>
-                No. Scripts only load on posts that actually have an active highlight.
+                FegoPics highlights important blog text on scroll to keep readers on your blog longer. The Pro version
+                lets you boost affiliate link clicks with floating notes over your hyperlinks on scroll.
               </p>
             </div>
           </details>
@@ -1946,7 +1820,7 @@
   </section>
 
   <!-- STICKY BOTTOM-RIGHT DOWNLOAD CTA -->
-  <a class="btn btn-primary sticky-bottom-btn" href="downloads/scrollstrike-lite.zip" id="stickyDownloadBtn">
+  <a class="btn btn-primary sticky-bottom-btn" href="downloads/fegopics.zip" id="stickyDownloadBtn">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
       stroke-linecap="round" stroke-linejoin="round">
       <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -2238,7 +2112,7 @@
     }
 
     // =========================================================================
-    // 3. INTERSECTION OBSERVERS (DEVICES, STICKY NAV LINK & DOWNLOAD CTA)
+    // 3. INTERSECTION OBSERVERS (DEVICES, SOLUTION CARD, NAV & CTA)
     // =========================================================================
     document.addEventListener('DOMContentLoaded', function () {
       const rows = document.querySelectorAll('.showcase-row[data-demo]');
@@ -2257,6 +2131,25 @@
       }, { threshold: 0.28 });
 
       rows.forEach(row => rowObserver.observe(row));
+
+      // Scroll-triggered FegoPics highlight on the Solution card (plays once and stays highlighted)
+      const solutionCard = document.getElementById('solutionCard');
+      const solutionMark = document.getElementById('mark-solution-highlight');
+
+      if (solutionCard && solutionMark) {
+        const solutionObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              setTimeout(() => {
+                runSequentialSweep(solutionMark, { autoRemove: false });
+              }, 260);
+              observer.unobserve(solutionCard);
+            }
+          });
+        }, { threshold: 0.55 });
+
+        solutionObserver.observe(solutionCard);
+      }
 
       // Show right-side "Pro Version" link in sticky navbar when links below scroll away
       const versionSwitcherBar = document.getElementById('versionSwitcherBar');

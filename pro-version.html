@@ -158,7 +158,6 @@
       display: block;
     }
 
-    /* Right-side blue link inside sticky navbar (appears when switcher links scroll away) */
     .nav-scroll-alt-link {
       font-size: 15px;
       font-weight: 700;
@@ -181,7 +180,6 @@
       text-underline-offset: 4px;
     }
 
-    /* Clean side-by-side blue links directly below navbar (centered horizontally) */
     .version-switcher-row {
       display: flex;
       justify-content: center;
@@ -539,7 +537,6 @@
       margin-bottom: 14px;
     }
 
-    /* Status HUD inside Device Screen */
     .demo-hud-badge {
       position: absolute;
       top: 12px;
@@ -582,7 +579,6 @@
       font-weight: 600;
     }
 
-    /* Exact Pro Tooltip Box matching original shared pro-version.html */
     .scrollstrike-tooltip-box {
       position: absolute;
       bottom: calc(100% + 15px);
@@ -671,7 +667,6 @@
       pointer-events: none;
     }
 
-    /* Exact Focus Mode Dim Overlay with XOR Spotlight Cutout Hole (from style.css & image_a665e0.png) */
     .ss-demo-focus-overlay {
       position: absolute;
       top: 0;
@@ -742,7 +737,6 @@
       gap: 112px;
     }
 
-    /* Problem & Solution Cards */
     .problem-solution-stack {
       display: flex;
       flex-direction: column;
@@ -814,7 +808,6 @@
       font-weight: 800;
     }
 
-    /* Expandable Features & How to Use Sections (Preserved from Original) */
     .expandable-card {
       background: transparent;
       border: none;
@@ -987,7 +980,6 @@
       box-shadow: 0 16px 36px -4px rgba(15, 23, 42, 0.12), 0 6px 14px -2px rgba(15, 23, 42, 0.06);
     }
 
-    /* CTA Banner & FAQs */
     .cta-banner-card {
       background: #ffffff;
       border: 1px solid var(--border);
@@ -1222,7 +1214,6 @@
       }
     }
 
-    /* PHONE VIEW (max-width: 767px) -> EXACT SHARED PRO PHONE DIMENSIONS + IPHONE CHASSIS */
     @media (max-width: 767px) {
       .container {
         padding: 0 18px;
@@ -1519,7 +1510,7 @@
       <div class="hero-brand-wrap">
         <img src="media/ScrollStrike-logo.jpg" alt="ScrollStrike Pro" class="hero-square-logo" />
         <div class="wp-plugin-label">
-          <span class="wp-label-title">Pro</span>
+          <span class="wp-label-title">ScrollStrike</span>
           <span class="wp-label-sub">WordPress Plugin</span>
         </div>
       </div>
@@ -1539,9 +1530,6 @@
             <line x1="12" y1="15" x2="12" y2="3"></line>
           </svg>
           <span>Free Download Plugin</span>
-        </a>
-        <a class="btn btn-outline" href="#what-pro-does">
-          <span>See Pro in Action</span>
         </a>
       </div>
     </div>
@@ -2579,7 +2567,6 @@
         const triggerRect = triggerEl.getBoundingClientRect();
         const vpRect = viewport.getBoundingClientRect();
 
-        // Match exact original shared pro-version scroll multiplier (0.7 mobile, 0.65 tablet/desktop)
         const offsetMultiplier = window.innerWidth <= 767 ? 0.7 : 0.65;
         const targetOffset = Math.max(0, (triggerRect.top - vpRect.top) - (viewport.clientHeight * offsetMultiplier));
 
@@ -2641,7 +2628,6 @@
 
       rows.forEach(row => rowObserver.observe(row));
 
-      // Show right-side "Lite Version" link in sticky navbar when switcher links scroll away
       const versionSwitcherBar = document.getElementById('versionSwitcherBar');
       const navScrollLiteLink = document.getElementById('navScrollLiteLink');
 
@@ -2659,7 +2645,6 @@
         navLinkObserver.observe(versionSwitcherBar);
       }
 
-      // Sticky bottom-right download button
       const heroDownloadBtn = document.getElementById('mainHeroDownloadBtn');
       const stickyDownloadBtn = document.getElementById('stickyDownloadBtn');
 
