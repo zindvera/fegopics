@@ -1,15 +1,15 @@
 {
-"name": "ScrollStrike",
-"slug": "scrollstrike",
-"version": "1.0.0",
-"homepage": "https://fegopics.site/pro-version.html",
-"download_url": "https://fegopics.site/downloads/ScrollStrike.zip",
-"requires": "6.0",
-"tested": "7.1.3",
-"requires_php": "7.4",
-"last_updated": "2026-12-04",
-"sections": {
-"description": "Increase your affiliate link clicks and conversions by showing eye-catching highlighter notes on links as visitors scroll through your blog content.",
-"changelog": "ChangelogInitial public release.Native Gutenberg block editor integration.Floating highlighter notes with text and image support on scroll.Focus Mode background dim and custom hex color picker for Pro users."
-}
+  "name": "ScrollStrike",
+  "slug": "scrollstrike",
+  "version": "1.0.0",
+  "homepage": "https://fegopics.site/pro-version.html",
+  "download_url": "https://fegopics.site/downloads/ScrollStrike.zip",
+  "requires": "6.0",
+  "tested": "7.2",
+  "requires_php": "7.4",
+  "last_updated": "2026-12-04",
+  "sections": {
+    "description": "<p>Increase your affiliate link clicks and conversions by showing eye-catching highlighter notes on links as visitors scroll through your blog content.</p>",
+    "changelog": "<h4>1.0.0</h4><ul><li>Initial public release.</li><li>Native Gutenberg block editor integration.</li><li>Floating highlighter notes with text and image previews on scroll.</li><li>Focus Mode background dim spotlight, custom hex colors, and display frequency rules.</li></ul>"
+  }
 }

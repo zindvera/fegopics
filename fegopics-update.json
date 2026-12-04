@@ -1,15 +1,15 @@
 {
-"name": "FegoPics Animated Text Highlighter",
-"slug": "fegopics",
-"version": "1.0.0",
-"homepage": "https://fegopics.site/",
-"download_url": "https://fegopics.site/downloads/fegopics.zip",
-"requires": "6.2",
-"tested": "6.8",
-"requires_php": "7.4",
-"last_updated": "2026-12-04",
-"sections": {
-"description": "Draw reader attention to key phrases with smooth left-to-right animated text highlights and underlines as visitors scroll through your blog posts.",
-"changelog": "ChangelogInitial public release.Native Gutenberg block editor integration.Left-to-right animated marker highlights and underlines on scroll.Custom hex and preset colors, trigger delay, font boost, and auto-remove wipe options."
-}
+  "name": "FegoPics Animated Text Highlighter",
+  "slug": "fegopics",
+  "version": "1.0.0",
+  "homepage": "https://fegopics.site/",
+  "download_url": "https://fegopics.site/downloads/fegopics.zip",
+  "requires": "6.2",
+  "tested": "7.2",
+  "requires_php": "7.4",
+  "last_updated": "2026-12-04",
+  "sections": {
+    "description": "<p>Draw reader attention to key phrases with smooth left-to-right animated text highlights and underlines as visitors scroll through your blog posts.</p>",
+    "changelog": "<h4>1.0.0</h4><ul><li>Initial public release.</li><li>Native Gutenberg block editor integration.</li><li>Left-to-right animated marker highlights and underlines on scroll.</li><li>Custom hex and preset colors, trigger delay, font boost, and auto-remove wipe options.</li></ul>"
+  }
 }
